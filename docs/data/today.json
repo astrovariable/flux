@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T13:10+05:30",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T13:25+05:30",
  "user_name": "Pranshu",
  "categories": [
   {
@@ -11,12 +11,12 @@
   {
    "id": "astro-ph.SR",
    "name": "Solar & stellar",
-   "count": 14
+   "count": 23
   },
   {
    "id": "astro-ph.EP",
    "name": "Exoplanets",
-   "count": 8
+   "count": 11
   }
  ],
  "keywords": [
@@ -30,52 +30,67 @@
  "authors": [
   "Massey"
  ],
- "match_count": 5,
+ "match_count": 10,
  "papers": [
   {
-   "id": "2612.39865",
-   "title": "Making a case for Case B: Dissecting the long-period WR + Be binary WR 143 with HERMES and Gaia",
+   "id": "2612.46463",
+   "title": "Prompt Engineering for Multi-Modal Recognition of TDE Candidates in the WFST Survey",
    "authors": [
-    "N. Van den put",
-    "D. Pauli",
-    "K. Deshmukh",
-    "H. Sana",
-    "K. Dsilva",
-    "T. Shenar"
+    "Chengyi Wang",
+    "Mingxin Wu",
+    "Ning Jiang",
+    "Wentao Luo",
+    "Tinggui Wang",
+    "Binyang Liu",
+    "Lulu Fan",
+    "Jie Lin",
+    "Minxuan Cai",
+    "Zelin Xu",
+    "Xianzhong Zheng",
+    "Xu Kong",
+    "Yongquan Xue",
+    "Wen Zhao",
+    "Feng Li",
+    "Jian Wang",
+    "Hongfei Zhang",
+    "Qingfeng Zhu",
+    "Ming Liang",
+    "Hairen Wang"
    ],
-   "abstract": "Long-period Wolf-Rayet binaries can serve as benchmark systems to calibrate Case B mass transfer in massive binary stars. While binary evolution models predict a considerable population descending from such a mass transfer phase, observed systems supporting it remain scarce. We aim to constrain the orbital parameters of WR 143, a newly identified long-period WR + Be binary, based on spectroscopy from the Mercator telescope and astrometry from Gaia Data Release 4. We also investigate whether a past episode of Case B mass transfer can account for the present-day orbital and stellar parameters of the system. We analyzed high-resolution optical spectra obtained with the HERMES spectrograph on the Mercator telescope. We derived radial velocities (RVs) for the binary components and combined them with the astrometric observations to constrain the orbital parameters of the system. We also fitted stellar atmosphere models to the observed spectrum to determine the stellar parameters, including mass estimates, of both components. Finally, we compared stellar parameters with detailed single and binary stellar evolution models to test possible formation scenarios. We determine dynamical masses for the binary components $M_{\\rm WR} = 8.8^{+2.0}_{-2.1}\\,M_\\odot$ and $M_{\\rm Be} = 8.4^{+1.4}_{-1.6}\\,M_\\odot$, and report individual luminosities of $\\log(L_{\\rm WR}/L_\\odot)=5.3\\pm0.2$ and $\\log(L_{\\rm Be}/L_\\odot)=4.1\\pm0.2$ for the WR and Be components, respectively. Based on a best-fit orbital period of 887 days, eccentricity of 0.25, and the rapid rotation of the Be star, we find the binary formation channel most plausible for WR 143. We propose WR 143 as a candidate post-Case-B massive binary. It highlights the occurrence of post-interaction systems that retain non-zero eccentricities, and will serve as a key system to calibrate eccentric mass transfer in massive binaries.",
+   "abstract": "The rapidly growing number of tidal disruption event (TDE) candidates from time-domain surveys such as the Zwicky Transient Facility (ZTF) and the Wide Field Survey Telescope (WFST) demands efficient candidate selection, while spectroscopic follow-up resources remain limited. In addition, the WFST $u$-band data provide valuable information for TDE classification that was rarely available in previous surveys. To exploit these data, we develop a prompting pipeline based on large language models (LLMs) for preliminary TDE classification, which aims to exclude sources clearly inconsistent with TDEs while retaining low-confidence candidates for further investigation. The pipeline analyses light curves and images in a multimodal framework and incorporates few-shot examples to improve classification. We evaluate the method with both ZTF and WFST data. For the ZTF sample, the pipeline achieves an optimistic TDE recall of $84.2\\%$ (including low-confidence candidates), with few supernovae (SNe) or AGNs misclassified as TDEs. For a test WFST map-filter, the pipeline recovers all spectroscopically confirmed TDEs with at least 27 observations. These results demonstrate the potential of LLM-based prompting as an efficient approach to screening TDE candidates before spectroscopic follow-up. We also separate the scientific and engineering components, allowing the pipeline to support a wide range of research topics.",
    "categories": [
-    "astro-ph.SR"
+    "astro-ph.IM",
+    "astro-ph.CO"
    ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
+   "primary": "astro-ph.IM",
+   "feed": "astro-ph.IM",
    "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.39865",
-   "pdf": "https://arxiv.org/pdf/2612.39865",
+   "link": "https://arxiv.org/abs/2612.46463",
+   "pdf": "https://arxiv.org/pdf/2612.46463",
    "feeds": [
-    "astro-ph.SR"
+    "astro-ph.IM"
    ],
    "matched": {
     "keywords": [
      "spectroscop",
-     "spectrograph",
-     "Be star"
+     "light curve"
     ],
     "authors": []
    },
    "is_match": true
   },
   {
-   "id": "2612.41210",
-   "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
+   "id": "2612.45433",
+   "title": "Revisiting V375 Cep and NGC 7142 in the Gaia Era: An Eclipsing Binary and Its Open Cluster Environment",
    "authors": [
-    "You Wu",
-    "Jiao Li",
-    "Hai-Liang Chen",
-    "Changqing Luo",
-    "Chao Liu"
+    "G\\\"{o}khan Y\\\"{u}cel",
+    "Eric L. Sandquist",
+    "Remziye Canbay",
+    "Matthew Shetrone",
+    "Volkan Bak{\\i}\\c{s}",
+    "Sel\\c{c}uk Bilir"
    ],
-   "abstract": "PG 0812+482 is a pulsating hot subdwarf B (sdB) star in a wide, near-circular Gaia DR4 astrometric orbit ($P = 1003.89 \\pm 5.27\\,\\mathrm{d}$, $e < 0.107$). Combining the DR4 orbit and bias-corrected parallax with broadband optical-mid-infrared photometry yields a high astrometric mass function ($f_{\\mathrm{ast}} = 0.826^{+0.107}_{-0.091}\\,M_{\\odot}$) and a spectral energy distribution (SED) radius $R_1 = 0.1994^{+0.0084}_{-0.0078}\\,R_{\\odot}$. The SED shows no infrared excess, ruling out single or multiple main-sequence companions massive enough to explain the orbit and implying a compact companion. Across published surface gravities ($\\log g = 5.13$-$5.50$), the median companion mass spans $M_2 = 1.14$-$1.44\\,M_{\\odot}$. Core helium burning disfavors the lowest gravities, and the stable Roche-lobe overflow (RLOF) core-mass-period relation at $1004\\,\\mathrm{d}$ points to the highest ($\\log g = 5.50$), giving $M_1 = 0.459^{+0.067}_{-0.058}\\,M_{\\odot}$ and $M_2 = 1.439^{+0.171}_{-0.148}\\,M_{\\odot}$ at the canonical neutron-star mass. MESA models reproduce the observed sdB parameters, surface helium, and orbit through stable RLOF from a $\\sim 1.9$-$2.0\\,M_{\\odot}$ donor followed by a post-detachment helium flash, making PG 0812+482 a promising wide sdB+neutron-star candidate. An ultramassive ($\\sim 1.35\\,M_{\\odot}$) white dwarf remains allowed within $1\\sigma$, and omitting the tentative DR4 parallax-bias correction would raise $M_2$. High-S/N blue-optical spectroscopy and targeted radial-velocity monitoring can test the gravity scale and the parallax zero point.",
+   "abstract": "We present a comprehensive analysis of the detached eclipsing binary V375 Cep and its host open cluster NGC 7142 by combining photometric, spectroscopic, astrometric, chemical, and evolutionary constraints. For the first time, the spectra of the two components of V375 Cep are disentangled and analyzed independently. We derive masses of $1.294^{+0.020}_{-0.018}$ and $0.873^{+0.015}_{-0.013}\\,M_\\odot$, radii of $1.628^{+0.016}_{-0.018}$ and $0.895^{+0.031}_{-0.020}\\,R_\\odot$, effective temperatures of $6060^{+157}_{-62}$ and $5072^{+197}_{-43}$ K, and metallicities of $[{\\rm Fe/H}]=+0.19^{+0.11}_{-0.02}$ and $+0.22^{+0.08}_{-0.06}$ dex for the primary and secondary, respectively. MESA binary evolution models indicate an age of $3.3\\pm0.1$ Gyr and predict that the primary will fill its Roche lobe in about 1.2 Gyr, initiating future mass transfer. For NGC 7142, the MCMC analysis of \\textit{Gaia} DR3 photometry using PARSEC isochrones yields a distance of $2467^{+205}_{-100}$ pc, an age of $3.3^{+0.7}_{-0.4}$ Gyr, and a mildly super-solar metallicity of [Fe/H]$=+0.19^{+0.06}_{-0.07}$ dex. We identify eight BSS candidates and obtain a photometric binary fraction of $0.390\\pm0.023$ for systems with $q\\geq0.5$. The close agreement between V375 Cep and NGC 7142 in astrometry, systemic velocity, kinematics, Galactic orbital properties, age, reddening, and metallicity strongly supports cluster membership. The detailed abundance pattern of the primary is also broadly consistent with published cluster abundances, although element-dependent differences remain. These results establish V375 Cep as a well-characterized benchmark for testing stellar and binary evolution in the controlled environment of an intermediate-age open cluster.",
    "categories": [
     "astro-ph.SR",
     "astro-ph.GA"
@@ -83,8 +98,8 @@
    "primary": "astro-ph.SR",
    "feed": "astro-ph.SR",
    "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.41210",
-   "pdf": "https://arxiv.org/pdf/2612.41210",
+   "link": "https://arxiv.org/abs/2612.45433",
+   "pdf": "https://arxiv.org/pdf/2612.45433",
    "feeds": [
     "astro-ph.SR"
    ],
@@ -97,35 +112,119 @@
    "is_match": true
   },
   {
-   "id": "2612.40381",
-   "title": "A 2% Mass Measurement of Microlensing Planet OGLE-2017-BLG-1434Lb From Keck Imaging",
+   "id": "2612.45973",
+   "title": "Orbital Harmonics and Phase-Dependent Spectral Blending in the Eccentric Binary $\\chi$ Draconis",
    "authors": [
-    "Yoon-Hyun Ryu",
-    "Zhixing Li",
-    "Zexuan Wu",
-    "Andrew Gould",
-    "Weicheng Zang",
-    "Sun-Ju Chung",
-    "Subo Dong",
-    "Cheongho Han",
-    "Chung-Uk Lee",
-    "Shude Mao",
-    "Qiyue Qian",
-    "Yossi Shvartzvald",
-    "Sean Terry",
-    "Hongjing Yang"
+    "Byeong-Cheol Lee",
+    "Gazinur Galazutdinov",
+    "Gennady Valyavin",
+    "Myeong-Gu Park",
+    "Beomdu Lim",
+    "Heon-Young Chang",
+    "Shenghong Gu",
+    "Jae-Rim Koo"
    ],
-   "abstract": "We resolve the lens and source of the planetary microlensing event OGLE-2017-BLG-1434 in Keck OSIRIS adaptive optics (AO) imaging taken $\\Delta t=8.914$ years after peak. We convert the measured heliocentric proper motion to the geocentric frame by incorporating the geocentric Einstein timescale, $t_{\\rm E}$, from the light curve, and thereby obtain both the Einstein radius, $\\theta_{\\rm E}= 1.335\\,{\\rm mas} \\pm 1.0\\%$, and the geocentric direction of lens-source motion, $\\Phi_\\pi = 74.8^\\circ\\pm 0.6^\\circ$ (north through east). The latter is combined with the ``one-dimensional'' light-curve measurement of the vector microlens parallax, $\\boldsymbol{\\pi}_{\\rm E}$, to yield $\\pi_{\\rm E}=0.421\\pm 1.0\\%$, and so to measurements of the host and planet masses, $M_{\\rm host} =0.390\\,M_\\odot \\pm 1.4\\%$, $m_{\\rm pl} = 7.88\\,M_\\oplus\\pm2.0\\%$, and system distance, $D_L=1.464\\,{\\rm kpc} \\pm 1.4\\%$. These results are in serious conflict with the ``traditional'' AO method based on combining $\\theta_{\\rm E}$ and the lens magnitude, $K_L$: several calibrations all yield $K_L$ values that are at least 0.3 mag too bright, which then imply lens masses at least 25\\% bigger than the measured mass. These cannot be resolved by the (much larger) statistical errors of the traditional method. The conflict may involve issues of calibration and/or errors in the empirical mass-luminosity relation, a set of problems that could more broadly affect the traditional method, variants of which will be used by Roman to measure the planetary mass function.",
+   "abstract": "We present a long-term spectroscopic study of the eccentric double-lined binary $\\chi$ Draconis using high-resolution BOES and NRES observations. Generalized Lomb-Scargle analyses of the radial velocities reveal significant periodicities at 280.5, 140.2, 93.5, and 70.8 d. The dominant signal corresponds to the known binary orbit, while the shorter periods closely match $P_{\\mathrm{bin}}/2$, $P_{\\mathrm{bin}}/3$, and $P_{\\mathrm{bin}}/4$. These shorter-period signals disappear below the 1% false-alarm probability threshold after subtraction of the complete eccentric Keplerian model, indicating that they are orbital harmonics rather than independent Keplerian signals. Similar periodicities recur in the bisector velocity span, bisector velocity curvature, line depth, equivalent width, and chromospheric diagnostics. The common harmonic pattern is best explained by the combination of the non-sinusoidal eccentric orbital motion and orbital-phase-dependent blending of the primary and secondary spectra. We conclude that periodicities in spectroscopic diagnostics of eccentric SB2 systems should be interpreted only after accounting for the complete eccentric binary orbit and phase-dependent spectral blending.",
    "categories": [
-    "astro-ph.EP",
-    "astro-ph.GA"
+    "astro-ph.SR",
+    "astro-ph.EP"
    ],
-   "primary": "astro-ph.EP",
-   "feed": "astro-ph.EP",
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
    "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40381",
-   "pdf": "https://arxiv.org/pdf/2612.40381",
+   "link": "https://arxiv.org/abs/2612.45973",
+   "pdf": "https://arxiv.org/pdf/2612.45973",
    "feeds": [
+    "astro-ph.SR",
+    "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [
+     "spectroscop"
+    ],
+    "authors": []
+   },
+   "is_match": true
+  },
+  {
+   "id": "2612.46426",
+   "title": "Deep Optical Images of Three New Galactic Nebulae: Two Evolved PNe and an Ionized Nebula Around a DO Star",
+   "authors": [
+    "Yann Sainty",
+    "Julien De Winter",
+    "Justin Anderson",
+    "Zouhair Benkhaldoun",
+    "Robert A. Fesen"
+   ],
+   "abstract": "Deep narrowband surveys are revealing many large, very faint emission nebulae around hot evolved stars. Deciding whether such objects are bona fide evolved planetary nebulae (PNe) or photoionized ambient interstellar gas is a recurring classification problem that must be addressed case by case. We present the first dedicated study of three large nebulae first reported in the Northern Sky Narrowband Survey (NSNS), located in Perseus, Cepheus, and Draco, to establish their nature and characterize their ionizing stars. We obtained deep H$\\alpha$ and [O III] images of the three fields (up to 100 hr per field), measured each nebula in the NSNS DR0.2 [O III] and H$\\alpha$ data, and analyzed the central stars using Gaia astrometry and photometry (DR3 and DR4), Johnson UBV photometry, GALEX photometry, and blackbody fits to their spectral energy distributions. The Perseus nebula is a 6' [O III]-dominated nebula centered on an 81 kK white dwarf at ~630 pc, implying a 1.1 pc diameter and a kinematic age of ~22 kyr. The Cepheus nebula is a 10' high-excitation nebula centered on a UV-bright compact star ($T_{\\rm eff} \\gtrsim 60$ kK, $R \\approx 0.02$-0.035 $R_\\odot$) at ~1 kpc, implying a ~3 pc diameter at the upper end of the known PN size distribution. Both are therefore apparent evolved PNe. In contrast, the Draco nebula, a 22' [O III] nebula around the luminous DO star HS 1830+7209 at 3.8 kpc, would be ~24 pc across, excluding a PN at high confidence if this star is the ionizing source. It is probably ambient halo gas photoionized in situ by the DO star, a smaller analog of the ionized nebulosity around PG 1034+001. Deep imaging combined with Gaia astrometry can classify such nebulae even before spectroscopy. Two of the three objects are apparent evolved PNe awaiting spectroscopic confirmation, while the third is probably a rare example of interstellar gas ionized in situ by a hot evolved star.",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46426",
+   "pdf": "https://arxiv.org/pdf/2612.46426",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [
+     "spectroscop"
+    ],
+    "authors": []
+   },
+   "is_match": true
+  },
+  {
+   "id": "2612.46480",
+   "title": "Metamorphic novae III. V612 Sct -- from a static evolution to wind evolution through a violent relaxation process",
+   "authors": [
+    "Mariko Kato",
+    "Izumi Hachisu"
+   ],
+   "abstract": "We identified the slow nova V612 Sct to be a new member of the metamorphic novae, in addition to HR Del, V723 Cas, V5558 Sgr, Gaia22alz, and V1405 Cas, from their similarities in the light curve and spectral evolution. V612 Sct shows common properties among the other metamorphic novae. The wind mass loss begins in the mid rising phase, followed by a large amplitude ($\\Delta V\\sim 2$ mag) optical variation around $M_V\\sim -5.5$, toward a final smooth decline. In the multi-peak phase, a constant $B-V$ color evolution suggests a free-free emission spectrum, and an anti-correlation between the optical brightness and wind velocity indicates a shock formation after each optical peak. The timescale of these large amplitude variations suggests the violent relaxation process as a dynamical phenomenon related to the free-fall time of a redgiant size envelope.",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46480",
+   "pdf": "https://arxiv.org/pdf/2612.46480",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [
+     "light curve"
+    ],
+    "authors": []
+   },
+   "is_match": true
+  },
+  {
+   "id": "2612.47172",
+   "title": "TESS Eclipsing Binary Stars. II. 50,000+ Eclipsing Binaries in Full-Frame Images from Sectors 1--26",
+   "authors": [
+    "Tilak Pawar",
+    "Marcin Wrona",
+    "Veselin B. Kostov",
+    "Elisa V. Quintana",
+    "Andrej Prsa"
+   ],
+   "abstract": "We present a catalog of eclipsing binaries detected in the full-frame images (FFIs) of Sectors 1--26 of the Transiting Exoplanet Survey Satellite (TESS). Candidates from a quasi-periodic eclipse search of FFI light curves to a TESS magnitude T~15 were triaged and vetted, and we determine ephemerides for those with periods up to 13 days. For each object we estimate the probability that its eclipse comes from the named star using pixel level tests, with a probability below 1% or above 99% for nearly 90% of objects. The eclipse is more likely than not on the named star for more than 50,000 objects, 12,400 of them new as EBs. We provide eclipse parameters, heuristic errors calibrated on injected binaries and a morphology score, and describe the statistical properties of the catalog, its completeness, and its agreement with earlier catalogs. The catalog accompanies this paper, and the light curves and pixel products will be made available as a MAST High-Level Science Product and on the Villanova TESS EB website, https://tessEBs.villanova.edu or https://ffi.tessEBs.villanova.edu.",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.EP"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.47172",
+   "pdf": "https://arxiv.org/pdf/2612.47172",
+   "feeds": [
+    "astro-ph.SR",
     "astro-ph.EP"
    ],
    "matched": {
@@ -137,40 +236,65 @@
    "is_match": true
   },
   {
-   "id": "2612.40497",
-   "title": "Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b",
+   "id": "2612.45960",
+   "title": "One companion too many? Reassessing Albireo Ad and the radial-velocity-inferred mass of Ac",
    "authors": [
-    "Yuya Hayashi",
-    "Stevanus Kristianto Nugroho",
-    "Kazumasa Ohno",
-    "Yui Kawashima",
-    "Hajime Kawahara",
-    "Quentin Changeat",
-    "Shota Notsu",
-    "Peter C. Smith",
-    "Krishna Kanumalla",
+    "Byeong-Cheol Lee",
+    "Myeong-Gu Park",
+    "Artie P. Hatzes",
+    "Huan-Yu Teng",
+    "Shenghong Gu",
     "Yeon-Ho Choi",
-    "Changwoo Kye",
-    "Michael R. Line",
-    "Adam B. Langeveld",
-    "Swaetha Ramkumar",
-    "Taiki Kagetani",
-    "Kiyoe Kawauchi",
-    "Akihiko Fukui",
-    "Norio Narita",
-    "Enric Palle"
+    "Beomdu Lim",
+    "Gazinur Galazutdinov",
+    "Jae-Rim Koo",
+    "Tae-Yang Bang",
+    "Hyeong-Ill Oh",
+    "Sang-Hee Kim",
+    "David Mkrtichian",
+    "Gennady Valyavin"
    ],
-   "abstract": "Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping). For TOI-1518\\,b ($T_{\\rm eq} \\approx 2500$\\,K), the most refractory elements, key to assessing cold trapping, have not been measured. Using dayside high-resolution emission spectroscopy with IGRINS-2 on Gemini North, we detect H$_2$O, CO, OH, and neutral Mg, Al, Si, Ti, and Fe, and tentatively Ca, Cr, and Co. Relative to Si, the most refractory Al, Ca, and Ti are depleted by $\\sim$0.5\\,dex, whereas the less refractory Fe and Mg are not, suggestive of partial cold trapping. A retrieval incorporating equilibrium condensation favors cold trapping ($\\Delta \\ln Z = 2.5$) and places the cold trap below the dayside temperature--pressure profile, indicating that it lies on the nightside. Independently of cold trapping, C and O are depleted relative to R ([C/R] = $-0.64^{+0.13}_{-0.12}$ and [O/R] = $-0.67^{+0.09}_{-0.08}$), whereas C/O ($0.59^{+0.08}_{-0.08}$) is near-solar. Because the major rock-forming elements Mg, Si, and Fe are little affected by cold trapping, these ratios are insensitive to its correction ($\\lesssim$0.05\\,dex). The rock-like O/R ratio can be explained by accretion of dry, carbon-bearing solids and C- and O-depleted gas inside the H$_2$O snow line after the pebble flux declined. Together with other ultra-hot Jupiters, this suggests that formation inside the H$_2$O snow line may be common.",
+   "abstract": "Albireo Ad has been proposed as the origin of a 371-day radial velocity (RV) signal with a semi-amplitude of 341 m s$^{-1}$ in Albireo Aa. We reassessed this signal using independent observations from the Bohyunsan Observatory Echelle Spectrograph and the Network of Robotic Echelle Spectrographs spanning 2003--2026. After subtraction of the Aa--Ac orbital contribution, no significant periodicity is recovered near 371 d, and the residual rms is 33.7 m s$^{-1}$. Line-bisector, Na I D$_1$, and H$\\alpha$ diagnostics show no corresponding periodicity. These results cast serious doubt on the persistence of the reported Keplerian signal. Combining our observations with historical RVs spanning 1898--2026 yields $P=121.20^{+3.59}_{-3.44}$ yr, $K_{\\mathrm{Aa}}=2.080^{+0.286}_{-0.279}$ km s$^{-1}$, and $e=0.203^{+0.043}_{-0.042}$. The semi-amplitude is approximately 29 percent smaller than the published joint RV--astrometric value. For fixed values of $M_{\\mathrm{Aa}}=5.2$ $M_\\odot$ and $i=156.15^\\circ$, the RV mass function gives a conditional estimate of $M_{\\mathrm{Ac}}=3.55^{+0.76}_{-0.67}$ $M_\\odot$. This value is closer to the evolutionary estimate of 2.7 $M_\\odot$ than to the earlier dynamical value of 5.23 $M_\\odot$. The conditional estimate reduces the RV-inferred mass excess under the adopted assumptions. The astrometric evidence for an additional unseen companion to Ac must be reassessed through a new joint RV--astrometric analysis.",
    "categories": [
     "astro-ph.EP"
    ],
    "primary": "astro-ph.EP",
    "feed": "astro-ph.EP",
    "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40497",
-   "pdf": "https://arxiv.org/pdf/2612.40497",
+   "link": "https://arxiv.org/abs/2612.45960",
+   "pdf": "https://arxiv.org/pdf/2612.45960",
    "feeds": [
     "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [
+     "spectrograph"
+    ],
+    "authors": []
+   },
+   "is_match": true
+  },
+  {
+   "id": "2612.45537",
+   "title": "Beyond a common grid: non-LTE inversion of multi-resolution chromospheric datasets",
+   "authors": [
+    "Adur Pastor Yabar",
+    "Jaime de la Cruz Rodriguez",
+    "Mats Carlsson"
+   ],
+   "abstract": "Chromospheric inference benefits from complementary spectroscopic and polarimetric diagnostics, often obtained with different spatial resolutions and samplings. Interpolating coarse observations onto a fine grid adds no independent spatial information and may introduce inconsistent inversion constraints. We extend the non-LTE inversion code STiC to jointly invert such observations using a spatially coupled, regularized, multi-resolution formalism. Window-dependent linear operators account for instrumental degradation, geometric transformations, and area-weighted resampling of synthetic profiles and response functions. Using synthetic observations from a 3D rMHD atmosphere representative of IRIS, CRISP, and CHROMIS, we compare undegraded (Ideal), conventionally interpolated (Standard), and operator-aware (Coupled) inversions. Standard produces larger spectral residuals than Ideal, unlike Coupled. At heights constrained by coarsely sampled Mg II diagnostics, Coupled recovers atmospheric structure and contrast closer to Ideal. The undegraded Mg II synthesis from Standard shows a severe spatial-power deficit, whereas Coupled retains substantially more power. These differences also reflect the adopted regularization and smoothing. Multi-resolution non-LTE inversion provides a consistent framework for combining differently sampled diagnostics without treating interpolated values as independent measurements. Its benefits may be greatest where diagnostics constrain overlapping atmospheric layers, although outcomes depend on weighting and regularization.",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.IM"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.IM",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.45537",
+   "pdf": "https://arxiv.org/pdf/2612.45537",
+   "feeds": [
+    "astro-ph.IM",
+    "astro-ph.SR"
    ],
    "matched": {
     "keywords": [
@@ -181,760 +305,44 @@
    "is_match": true
   },
   {
-   "id": "2612.40685",
-   "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
+   "id": "2612.45416",
+   "title": "On the equilibrium and stability of rapidly and uniformly rotating stars",
    "authors": [
-    "Francesco Amadori",
-    "Paolo Giacobbe",
-    "Matteo Brogi",
-    "Patricio E. Cubillos",
-    "Alessia di Paola",
-    "Mario Basilicata",
-    "Federico Biassoni",
-    "Aldo Stefano Bonomo",
-    "Francesco Borsa",
-    "Mattia Claudio D'Arpa",
-    "Gloria Guilluy",
-    "Michael R. Line",
-    "Monica Rainer",
-    "Peter C. B. Smith",
-    "Alessandro Sozzetti",
-    "Tiziano Zingales"
+    "Eric R. Coughlin",
+    "Ananya Bandopadhyay"
    ],
-   "abstract": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has rapidly developed with the advancement of observational capabilities and data analysis techniques. Ground-based high-resolution spectroscopy with optical and NIR echelle spectrographs and space-based low-resolution spectrophotometry provide complementary information thanks to their sensitivity to different atmospheric depths. Atmospheric characterization requires multiple, separate, sophisticated numerical tools that rely on common frameworks such as spectral processing pipelines for handling telluric and stellar contamination on HR datasets, radiative transfer codes, and Bayesian inference methods. However, retrieval frameworks that account for the different spectral content and analysis steps of space- and ground-based observations are still scarce. Here we present and validate GUIBRUSHR (Graphic User Interface for Bayesian Retrieval Using Spectroscopy at High Resolution), a module-based tool aimed at unifying data analysis and atmospheric retrievals, including HR-specific steps such as telluric line removal and cross-correlation function analysis. GUIBRUSHR is designed with a modular architecture intended to facilitate extension to current and upcoming instruments such as ANDES@ELT and ARIEL.",
+   "abstract": "We develop an ``adiabatic spin-up model'' (ASUM) to study the impact of rotation on main sequence stars. The ASUM assumes that fluid elements preserve their entropy upon being torqued to an angular velocity $\\Omega$, and decomposes their Lagrangian displacement into spherically symmetric and aspherical responses. Each response possesses an equilibrium (i.e., time-steady) solution that does not depend on the means by which the star is torqued, and the spherically symmetric equilibrium state does not explicitly rely on the smallness of $\\Omega/\\Omega_{\\star}$, where $\\Omega_{\\star} = \\sqrt{GM_{\\star}/R_{\\star}^3}$ with $M_{\\star}$ ($R_{\\star}$) the stellar mass (irrotational stellar radius). We use this feature to show that there is a critical angular velocity, $\\Omega_{\\rm crit}$, above which solutions for the spherically symmetric response do not exist and that we identify as the maximum rotation rate of the star. We find $\\Omega_{\\rm crit}/\\Omega_{\\star} = 0.64+0.13\\left(M_{\\star}/M_{\\odot}-0.3\\right)$ for $0.3 \\le M_{\\star}/M_{\\odot} \\le 1.5$, and $\\Omega_{\\rm crit}/\\Omega_{\\star} = 0.80 \\pm 0.02$ for all $M_{\\star} > 1.5 M_{\\odot}$, independent of stellar mass and age (up to at least $15 M_{\\odot}$). We also show that high-mass stars ($\\gtrsim 1 M_{\\odot}$) satisfy $R_{\\rm equator}/R_{\\rm pole} \\simeq 4/3$ at $\\Omega_{\\rm crit}$, where $R_{\\rm equator}$ ($R_{\\rm pole}$) is the equatorial (polar) radius. The ASUM-predicted $\\Omega_{\\rm crit}$ ($R_{\\rm equator}/R_{\\rm pole}$) is therefore substantially larger (smaller) than the Roche value of $\\sim 0.54\\, \\Omega_{\\star}$ ($1.5$). These results have numerous theoretical and observational implications, and we discuss those relevant to Be stars and repeating partial tidal disruption events.",
    "categories": [
-    "astro-ph.EP",
-    "astro-ph.IM"
+    "astro-ph.HE",
+    "astro-ph.SR",
+    "math-ph",
+    "math.MP"
    ],
-   "primary": "astro-ph.EP",
-   "feed": "astro-ph.IM",
+   "primary": "astro-ph.HE",
+   "feed": "astro-ph.SR",
    "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.40685",
-   "pdf": "https://arxiv.org/pdf/2612.40685",
+   "link": "https://arxiv.org/abs/2612.45416",
+   "pdf": "https://arxiv.org/pdf/2612.45416",
    "feeds": [
-    "astro-ph.IM",
-    "astro-ph.EP"
+    "astro-ph.SR"
    ],
    "matched": {
     "keywords": [
-     "spectroscop",
-     "spectrograph"
+     "Be star"
     ],
     "authors": []
    },
    "is_match": true
   },
   {
-   "id": "2612.40021",
-   "title": "Doing More for Less in Space",
+   "id": "2612.46992",
+   "title": "Three-dimensional dust density map of the Milky Way from Gaia DR4 XP reddenings",
    "authors": [
-    "Daniel Baker",
-    "Jack Burns",
-    "Richard Obermann",
-    "William Possel",
-    "Kevin Strait",
-    "Carter Balow",
-    "Skyler McCabe"
-   ],
-   "abstract": "The United States faces a fundamental challenge in space exploration: how to maximize scientific and operational returns in an environment of increasingly constrained resources. Doing more for less is not simply trying to reduce mission costs whenever possible. It also demands a critical examination of the institutional practices, technical requirements, and funding mechanisms that determine how effectively the nation's space investments translate into scientific discoveries. To address this challenge, the Colorado Space Policy Center convened a workshop at the University of Colorado Boulder, bringing together participants with distinguished backgrounds in government, academia, industry, and the space policy community. Discussions examined opportunities to improve space science mission development and execution while preserving technical rigor and scientific ambition. The workshop highlighted several interconnected challenges: (1) Risk management and mission assurance: Inflexible application of legacy redundancy, testing, and oversight requirements can increase costs and schedules without necessarily improving mission outcomes. Risk should be evaluated in the context of specific scientific objectives and consequences of failure. (2) Procurement and institutional processes: Prescriptive requirements, administrative burdens, and inconsistent acquisition practices can discourage innovation and divert resources from mission development. (3) Funding stability and mission opportunities: Unpredictable funding and irregular flight opportunities undermine workforce continuity, technology development, and sustained scientific progress.",
-   "categories": [
-    "astro-ph.IM"
-   ],
-   "primary": "astro-ph.IM",
-   "feed": "astro-ph.IM",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40021",
-   "pdf": "https://arxiv.org/pdf/2612.40021",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40293",
-   "title": "Conversion of a Telecommunications Antenna into a Radio Telescope: Laser-Scanning Metrology of the Complete Cassegrain Beam-Waveguide System",
-   "authors": [
-    "Asif Rasha",
-    "Tim Natusch",
-    "Robin McNeill",
-    "Sergei Gulyaev"
-   ],
-   "abstract": "Redundant telecommunications antennas are increasingly being converted into radio telescopes, but the surface accuracy and optical alignment of their reflectors often remain unverified after decades of operation. Radio telescope efficiency estimates commonly consider only the main reflector (MR), sometimes including the sub-reflector (SR), while beam-waveguide (BWG) mirrors are rarely assessed. We report laser-scanning (LS) characterisation of all six reflecting surfaces of the Warkworth 30-m BWG Cassegrain antenna, whose conversion into a radio telescope was described by Woodburn et al. (2015). Previous metrology covered only the MR and SR; here we extend measurements to the four BWG mirrors. To our knowledge, this is the first LS study to measure the MR, SR and BWG mirrors together in a single registered frame defined at the MR vertex. Each surface was segmented and fitted to an appropriate reference model: a shaped paraboloid (MR), a shaped hyperboloid (SR), planes (flat BWG mirrors) and off-axis paraboloids (curved BWG mirrors). Surface RMS residuals range from 0.7 to 1.5 mm. Measured diameters and mirror separations agree with the manufacturer's schematic to within a few per cent. Ray tracing of the reconstructed optics provides the focal lengths of the reflecting surfaces and the focus at the feed position, also serving as a consistency check on the measured geometry. The Ruze equation gives an indicative surface-error efficiency of about 88% at 6 GHz for the MR alone. Combining all six surfaces in quadrature yields a system RMS of about 2.3 mm and an indicative efficiency of 71.9%, showing that neglecting the SR and BWG mirrors could lead to an overestimate. The results provide surface errors, relative positions, focal lengths and feed focus information relevant to receiver placement, future band upgrades and geodetic modelling of this and other converted Cassegrain antennas.",
-   "categories": [
-    "astro-ph.IM"
-   ],
-   "primary": "astro-ph.IM",
-   "feed": "astro-ph.IM",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40293",
-   "pdf": "https://arxiv.org/pdf/2612.40293",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40552",
-   "title": "Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy",
-   "authors": [
-    "Yogesh Wadadekar"
-   ],
-   "abstract": "Next-generation radio observatories such as the Square Kilometre Array Observatory (SKAO) combine unprecedented instrumental complexity with data rates measured in terabytes per second. The software stacks that control these arrays, the operations teams that run them, and the scientific workflows that exploit their data are all approaching the limits of what conventional human-scale practice can sustain. This paper argues that recent advances in artificial intelligence -- reasoning-capable large language models (LLMs), agentic coding systems, and domain-specific deep learning -- offer promising approaches to push these limits in three coupled areas: (1) AI-assisted development of telescope monitor-and-control, signal-processing, and calibration software; (2) AI-driven operations including anomaly detection, predictive maintenance, operator copilots, radio frequency interference (RFI) mitigation, and bounded autonomous safety actions; and (3) AI augmentation of the radio astronomy science workflow from calibration and imaging through source finding, transient discovery, followed by data analysis and publication. Taking the SKAO as a case study, I survey the state of the art as of 2026, identify near-term opportunities, adapt established levels-of-automation schemes into a four-level autonomy framework for observatory control, and discuss the verification, governance, and workforce challenges that must be solved before these capabilities can be trusted in production. The SKAO applications described are the author's proposals for discussion, not deployed systems, and are not endorsed by SKAO management.",
-   "categories": [
-    "astro-ph.IM"
-   ],
-   "primary": "astro-ph.IM",
-   "feed": "astro-ph.IM",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40552",
-   "pdf": "https://arxiv.org/pdf/2612.40552",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40995",
-   "title": "Empirical modeling and in-flight characterization of the extended point spread function for the Einstein Probe Wide-field X-ray Telescope",
-   "authors": [
-    "Jiayi Chen",
-    "Haiwu Pan",
-    "Huaqing Cheng",
-    "Chen Zhang",
-    "Donghua Zhao",
-    "Wenxin Wang",
-    "Jiejia Liu",
-    "Zhixing Ling",
-    "Junjie Mao",
-    "Weimin Yuan"
-   ],
-   "abstract": "The lobster-eye micro-pore optics of the Einstein Probe Wide-field X-ray Telescope (EP/WXT) produce an extended and anisotropic point spread function (PSF), causing bright point sources to contaminate diffuse or extended X-ray emission over large detector areas. We develop an empirical, energy-dependent PSF reconstruction framework for bright-source contamination prediction in EP/WXT observations. Laboratory calibration data are used as consistency checks, while the final reference model is built from in-flight Sco X-1 observations on CMOS 33. The model combines energy-resolved smoothed maximum profile templates with normalized photon-count ratios in segmented functional regions. Across seven energy bands from 0.4 to 2.0 keV, the extended-to-core count ratio decreases from 7.43 to 3.84, showing that the PSF becomes compact at higher energies. Internal validation with the retained Sco X-1 sample yields median absolute regional residuals of 16.1-17.7% and median integrated flux biases below 7.4%. The resulting CMOS 33-based reference model provides a practical basis for energy-dependent bright-source contamination prediction and threshold-based masking, and future in-flight calibration observations will further improve the accuracy of the PSF model.",
-   "categories": [
-    "astro-ph.IM",
-    "astro-ph.HE"
-   ],
-   "primary": "astro-ph.IM",
-   "feed": "astro-ph.IM",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40995",
-   "pdf": "https://arxiv.org/pdf/2612.40995",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.39784",
-   "title": "Wide unseen companions to white dwarfs within 500pc from joint Gaia DR4 and multi-epoch archival astrometry",
-   "authors": [
-    "Simone Scaringi",
-    "Paul J. Groot",
-    "Christian Knigge",
-    "James Munday",
-    "Kieran O'Brien"
-   ],
-   "abstract": "White dwarfs (WDs) are well suited to searches for unseen companions because photometry alone can rule out main-sequence companions. Gaia Data Release 4 (DR4) provides orbits for such binaries only up to periods of ~6.5 yr, just beyond its 5.5 yr baseline. Wider companions show up as excess astrometric scatter and curved arcs. In work carried out largely by generative AI agents, we search for such companions to WDs within 500 pc that have no DR4 orbit, adding SDSS, Pan-STARRS1 and ZTF positions spanning up to 26 yr. Of 48 isolated WDs with excess astrometric scatter and photometry consistent with a single WD, 28 show orbital motion. For 13 of these, the archival positions pin down the period (5-15 yr) and show mostly modest eccentricities, none with Gaia data alone. The other 15 are open arcs, with lower limits on their periods. Only Gaia BH27 requires a companion that is neither a WD nor a neutron star (NS): a black hole (BH) of $8.1^{+1.1}_{-0.9}\\,M_\\odot$, the nearest known at 130 pc. The $0.84\\pm0.04\\,M_\\odot$ WD J1203-0351 has a companion of $1.35^{+0.27}_{-0.19}\\,M_\\odot$, a NS or a massive WD, and three open arcs could host a NS, BH or WD. Most of the other 23 are probably wide double WDs. These masses assume random orientations and log-uniform priors on companion mass and period. With Gaia data alone, a Gaussian prior on the Thiele-Innes elements, which favours large orbits, would raise the lower mass limits of open arcs about sevenfold, making many WD companions appear to require a NS or BH.",
-   "categories": [
-    "astro-ph.SR",
-    "astro-ph.GA",
-    "astro-ph.HE"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.39784",
-   "pdf": "https://arxiv.org/pdf/2612.39784",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.39870",
-   "title": "Magnetic field, accretion, and planet of the youngest known transiting-planet host",
-   "authors": [
-    "J. -F. Donati",
-    "E. Gaidos",
-    "P. I. Cristofari",
-    "L. Arnold",
-    "S. H. P. Alencar",
-    "J. Bouvier",
-    "\\'A. K\\'osp\\'al",
-    "M. Audard",
-    "the SPIRou science team"
-   ],
-   "abstract": "We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over one season and including a transit of the close-in planet. Following a detailed spectral modeling with ZeeTurbo, we investigated the longitudinal field probing the large-scale magnetic field of IRAS04125+2902 and the differential temperature sensitive to surface spots, and characterized how their rotational modulation evolved over our 524-d campaign. With ZDI, we reconstructed the large-scale magnetic field of IRAS04125+2902 from LSD unpolarized and circularly-polarized profiles derived from the SPIRou spectra, and found it to be mostly consisting of a 1.2 kG dipole inclined at 10deg to the rotation axis, while the small-scale field reached 1.5 kG. RVs inferred from a LBL analysis of the SPIRou spectra mostly reflected stellar activity, causing the planet signature to remain undetected with a mass upper limit of 0.11 Mjup. The planet transit observation indicated a planet radius of $1.37\\pm0.11$ Rjup and thus an upper limit on the planet bulk density of $0.043\\pm0.010$ g/cm$^3$, suggesting that IRAS04125+2902 b is likely a young inflated Neptune rather than a hot Saturn. During the transit, we detected HeI $\\lambda$1083.3 nm excess red-shifted absorption following ingress, but the stellar variability and limited baseline prevented us from unambiguously attributing it to the planet atmosphere. We also found that IRAS04125+2902 is in propeller mode with a mass-accretion rate lower than $10^{-11.3}$ Msun/yr and a magnetospheric radius larger that the corotation radius at which the Keplerian period in the disk equals the stellar rotation period. This propeller mode may account for the observed variability in the blue wing of HeI probing the conical disk wind, but not for the unusually slow rotation rate of IRAS04125+2902.",
-   "categories": [
-    "astro-ph.SR",
-    "astro-ph.EP"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.39870",
-   "pdf": "https://arxiv.org/pdf/2612.39870",
-   "feeds": [
-    "astro-ph.SR",
-    "astro-ph.EP"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.39971",
-   "title": "Synthetic stellar libraries and simulations for astrophysical parametrization in the Gaia space mission",
-   "authors": [
-    "A. J. Korn",
-    "R. Sordo",
-    "R. Andrae",
-    "R. Blomme",
-    "I. Brott",
-    "J. -C. Bouret",
-    "A. Chiavassa",
-    "P. de Laverny",
-    "R. Drimmel",
-    "B. Edvardsson",
-    "M. Fouesneau",
-    "Y. Fr\\'emat",
-    "W. -R. Hamann",
-    "P. Hauschildt",
-    "D. Homeier",
-    "E. Josselin",
-    "O. Kochukhov",
-    "A. Lanzafame",
-    "A. Lobel",
-    "P. A. Palicio",
-    "B. Plez",
-    "L. Sarro",
-    "F. Th\\'evenin",
-    "A. Vallenari",
-    "J. Zorec",
-    "C. A. L. Bailer-Jones",
-    "O. Creevey",
-    "F. De Angeli",
-    "P. Montegriffo",
-    "G. Seabroke",
-    "M. Smith"
-   ],
-   "abstract": "Context. Given the unprecedented scale of the Gaia data set, this article discusses the compilation and implementation of synthetic stellar libraries that provide both computational feasibility and high interpolation accuracy in the derivation of astrophysical parameters from Gaia XP and RVS data. Aims. The model-based framework adopted by the Gaia Data Processing and Analysis Consortium (DPAC) is described. It is used to derive stellar parameters for tens to hundreds of millions of stars. Methods. We provide basic properties of the libraries for different classes of stars used by Gaia DPAC Coordination Unit (CU) 8, devoted to the extraction of Astrophysical Parameters, as well as the rest of the Gaia Consortium. The libraries address relevant physical effects (e.g. dust, convection, departures from local thermodynamic equilibrium in the line formation, stellar winds) in a classical-model setting. Much of the stellar-parameter space is covered by two or more libraries, allowing for direct comparisons and assessment of input-physics uncertainties. Such comparisons were extensively done in Gaia Data Release (DR) 3. The synthetic libraries are used to parametrize Gaia spectra throughout most of the parameter space. By making the libraries available, users of Gaia data can reproduce specific library implementations and trace their potential biases in specific scientific applications. Results. The compiled stellar libraries support multiple Gaia data-analysis pipelines, contributing to the generation of Gaiacatalog products and enabling a broad range of scientific applications, in Gaia DPAC and the community at large.",
-   "categories": [
-    "astro-ph.SR",
-    "astro-ph.GA"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.39971",
-   "pdf": "https://arxiv.org/pdf/2612.39971",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40113",
-   "title": "Data-constrained MHD Simulation of Eruptive and Confined Flare Eruptions in AR 13663",
-   "authors": [
-    "Nian Liu",
-    "Satoshi Inoue",
-    "Ju Jing",
-    "Keiji Hayashi",
-    "Haimin Wang"
-   ],
-   "abstract": "We present data-constrained magnetohydrodynamic (MHD) simulations performed in spherical coordinates to investigate three consecutive flares (two X1.3-class eruptive flares and one M7.5-class confined flare) produced by solar active region 13663 within a 6h interval on 2024 May 5. The simulations are initialized from nonlinear force-free field (NLFFF) extrapolations based on photospheric vector magnetograms and evolved under the zero-beta MHD approximation. Magnetic reconnection is locally enhanced at locations inferred from the evolution of AIA 1600A flare ribbons, leading to the formation of highly twisted magnetic flux ropes (MFRs) and successful eruptions in the two X1.3 events associated with CMEs. For the confined M7.5 flare, AIA EUV observations are further incorporated to evaluate and refine the pre-flare NLFFF configuration and guide the simulation setup. The results indicate that the confinement is governed primarily by the location of the initial reconnection: unlike the eruptive cases, the reconnection does not produce a magnetic configuration favorable for the formation and upward development of an erupting MFR. These results highlight the importance of the early stage reconnection geometry in determining whether a flare develops into an eruptive or confined event. Such a conclusion is based on larger scale coronal modeling in spherical coordinates.",
-   "categories": [
-    "astro-ph.SR"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40113",
-   "pdf": "https://arxiv.org/pdf/2612.40113",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40514",
-   "title": "Nonzero phase shift of evanescent acoustic waves in the lower solar atmosphere",
-   "authors": [
-    "Hirdesh Kumar",
-    "S. P. Rajaguru",
-    "Brajesh Kumar"
-   ],
-   "abstract": "The phase behavior of acoustic waves in the lower solar atmosphere provides important information about wave propagation. Previous studies have reported nonzero phase shifts in the evanescent frequency range and possible sign reversals near 3.0 mHz, but their observational robustness and physical interpretation remain uncertain. We investigate the phase shifts and travel times of acoustic waves within the photosphere and across the photosphere-chromosphere interface in the quiet Sun, focusing on their height and frequency dependence. Multi-height line-of-sight velocities are inferred using the bisector method applied to photospheric Fe I 6173 A and chromospheric Halpha 6563 A observations from the Swedish Solar Telescope (SST). Fast Fourier transform and k-\\omega phase-difference analyses are used to examine phase shifts, travel times, and wave propagation. We detect nonzero phase shifts for acoustic waves in the photospheric evanescent frequency range, corresponding to phase travel times of approximately 1 s. Unlike previous studies, we find no sign reversal in the phase shift or travel time near 3 mHz in the Fe I observations. The phase shifts retain the same sign throughout the investigated frequency range, suggesting the influence of complex wave dynamics. The phase shifts between velocities inferred from the Fe I and Halpha lines decrease in the 6-8 mHz range. Our k-\\omega analysis shows that this decrease is mainly caused by phase wrapping near 6.5 mHz rather than an intrinsic change in wave propagation. Our findings support the presence of nonzero phase differences in the evanescent frequency range and reveal discrepancies with earlier reports of sign reversals near 3 mHz. They also highlight the importance of phase unwrapping when interpreting acoustic-wave propagation in the lower solar atmosphere.",
-   "categories": [
-    "astro-ph.SR"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40514",
-   "pdf": "https://arxiv.org/pdf/2612.40514",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40780",
-   "title": "X-rays from RR Lyrae stars. The weak energetic coupling between shock and magnetic activities in the atmosphere",
-   "authors": [
-    "Junzhang Li",
-    "Mingjun Liu",
-    "Haonan Yang",
-    "Yun Wang",
-    "He-Yang Liu"
-   ],
-   "abstract": "How does particle acceleration proceed in shock-magnetised environments? RR Lyrae stars exhibit exceptionally strong pulsational shocks compared with classical Cepheids, yet their high-energy activity remains poorly understood. To address this question, we performed a 3D time-dependent MHD simulation of the global stellar atmosphere and systematically cross-matched several X-ray catalogues with RR Lyrae stars. Our simulations reveal several hydrodynamic structures independent of magnetic reconnection, including localised high-temperature regions and outward-propagating shocks. Across the shock front, the magnetic field varies more smoothly than the temperature field. The high-temperature regions lie predominantly downstream of shock fronts, while the high plasma beta indicates gas-pressure dominance and weak energetic coupling between shocks and magnetic fields, including potential reconnection. We found 18 X-ray counterparts associated with 11 RR Lyrae stars. All of their X-ray spectra are well fitted by one or two APEC models, with no evidence of non-thermal emission or strong absorption. Their X-ray-to-bolometric luminosity ratio spans from 1E-7 to 1E-3, far exceeding the value expected from shocks. The RX-Rossby number relation remains consistent with that of main-sequence stars, indicating no significant contribution from shocks. These observational features suggest that the X-ray emission originates in the outer stellar atmosphere and is devoid of relativistic electrons from the inner shock region. The simulations indicate shock-dominated heating but weak energetic coupling between shocks, magnetic fields, and potential reconnection. The X-rays from many RR Lyrae stars are likely powered by magnetic activity and show little association with shocks. Key words. stars: variables: RR Lyrae-stars: flare-stars: magnetic field-magnetohydrodynamics (MHD)-shock waves-X-rays: stars",
-   "categories": [
-    "astro-ph.SR",
-    "astro-ph.HE"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40780",
-   "pdf": "https://arxiv.org/pdf/2612.40780",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.41100",
-   "title": "Evolution of Ca II Triplet Activity in Solar Twins from Gaia DR4 RVS Mean Spectra",
-   "authors": [
-    "Henggeng Han",
-    "Song Wang",
-    "Xue Li",
-    "Chuanjie Zheng",
-    "Zhenxuan Liao",
-    "Xinlin Zhao",
-    "Jifeng Liu"
-   ],
-   "abstract": "Weakened magnetic braking, the reduced efficiency of angular-momentum loss in old solar-type stars, has been inferred from rotation period measurements, yet whether it also leaves an imprint on the magnetic activity--age relation is unclear. Because magnetic activity is driven by stellar dynamo, which is closely related to rotation, a change of the braking efficiency may be reflected in the way activity decays with age. To test this, we construct a homogeneous sample of 6594 solar twins from publicly available \\emph{Gaia} DR4 Radial Velocity Spectrometer (RVS) spectra and measure the activity level ($R_{\\rm{Ca, 8542}}^{'}$) of the core of the \\caii $\\lambda\\lambda \\, 8542$ line. We model the $R_{\\rm{Ca,8542}}^{'}$--age relations with a single power law and with a piecewise linear model, each including a metallicity term, since stars with different metallicity show distinct activity at a given age. The piecewise model yields knee at 2.44 Gyr, close to the age interval of 2.6--3.7 Gyr in which weakened magnetic braking is expected to set in for solar-type stars. However, a comparison based on the Bayesian information criterion strongly favours the single power law, which predicts a relation almost indistinguishable from that of the piecewise model. We therefore conclude that a simple power law is sufficient to describe the evolution of chromospheric activity of solar twins, and that no clear imprint of weakened magnetic braking phase is identified in the activity--age relation with the present sample.",
-   "categories": [
-    "astro-ph.SR"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.41100",
-   "pdf": "https://arxiv.org/pdf/2612.41100",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.41239",
-   "title": "Twelve long-period black hole binaries from Gaia DR4 and archival astrometry",
-   "authors": [
-    "Kareem El-Badry",
-    "Hans-Walter Rix",
-    "Samuel Whitebook",
-    "Cheyanne Shariat",
-    "Casey Y. Lam",
-    "Joshua D. Simon",
-    "Leonardo Betancourt",
-    "Kevin B. Burdge",
-    "Maude Gull",
-    "Jessica R. Lu",
-    "Laurent Mahy",
-    "Tsevi Mazeh",
-    "Geoffrey Mo",
-    "Johanna M\\\"uller-Horn",
-    "Pranav Nagarajan",
-    "Ben Pennell",
-    "Dominick Rowan",
-    "Sahar Shahaf",
-    "Mitchel Stoop",
-    "Natsuko Yamaguchi"
-   ],
-   "abstract": "We combine Gaia DR4 epoch astrometry with archival imaging to identify 12 dormant black holes (BHs) in long-period binaries, 11 of which are new discoveries. The systems' orbital periods span 4.5--26 yr, with 10 exceeding the 5.5 yr baseline of DR4. Using archival astrometry, mostly from ground-based surveys, we detect the motion predicted by Gaia in nine systems at high significance and tighten orbital constraints on the remaining three. Our joint fits yield $3\\sigma$ lower limits of $3.2$--$18.9\\,M_\\odot$ on the masses of the unseen companions. With Gaia alone, these limits exceed $3\\,M_\\odot$ for only six systems. The sample includes a hierarchical triple and two red giants at $\\simeq 9$ kpc. Although we imposed no cuts on metallicity or kinematics, seven of the 10 nondegenerate companion stars have $\\mathrm{[Fe/H]}\\lesssim -1$ and likely belong to the stellar halo. The four highest BH mass estimates (posterior medians of $32$--$41\\,M_\\odot$) all come from this group, though three remain sensitive to the adopted distances. The sample includes two new white dwarf (WD) + BH binaries at distances of 167 and 418 pc, for which archival astrometry raises the $3\\sigma$ lower limits on the companion masses from below $1\\,M_\\odot$ to 5.1 and $4.8\\,M_\\odot$. The three nearest known BHs now all have WD companions. Simulations of our search suggest that WDs are $\\sim 50$ times as likely as FGK stars to have a BH companion with an orbital period between 100 d and 20 yr, and $\\gtrsim 250$ times as likely as M dwarfs. Our results demonstrate that existing ground-based imaging can extend the sensitivity of Gaia BH searches to orbital periods of decades.",
-   "categories": [
-    "astro-ph.SR",
-    "astro-ph.GA"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.41239",
-   "pdf": "https://arxiv.org/pdf/2612.41239",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.41303",
-   "title": "Reassessing the Secular Period Change of {\\delta} Cephei: Rotation and Numerical Resolution in Stellar Evolution Models",
-   "authors": [
-    "Wafa Gull",
-    "Zuhoor Elahi",
-    "Christopher Sirola"
-   ],
-   "abstract": "We investigate the numerical robustness of evolutionary period-change predictions for the classical Cepheid Delta Cephei using rotating MESA stellar structures and GYRE fundamental radial-mode periods. In a controlled, wind-free model family of 5.23 solar masses, initial rotation fractions of 0.150 and 0.155 bracket the observed period-change rate of -0.1006 seconds per year. However, an independently evolved model at the interpolated rotation fraction of 0.1522 fails to reproduce this estimate. Full-track refinement of the MESA timestep coefficient from 1.0 to 0.5 changes the blueward period derivative from -0.126409 to -0.254749 seconds per year, substantially exceeding the effect of mesh-only refinement (-0.134093 seconds per year). Stronger combined refinement yields -0.322280 seconds per year. Despite similar radii of 44.755-44.776 solar radii at the observed-period crossing, the models exhibit markedly different contraction rates. Stellar contraction accounts for approximately 87 percent of the logarithmic period decrease, with the remainder associated with changes in the effective pulsation constant. Independent tests comprising 292 GYRE solutions on 73 fixed stellar structures reveal GL4-GL6 period differences below 0.0053 seconds, indicating that the tested pulsation integration schemes contribute comparatively little to the evolutionary numerical sensitivity. Additional diagnostics examine evolutionary trajectories, internal stellar properties, and derivative-fitting sensitivity. Full evolutionary numerical convergence and a unique initial rotation constraint remain unestablished. These findings highlight the importance of numerical validation before interpreting agreement between theoretical and observed Cepheid period-change rates as a reliable constraint on stellar rotation.",
-   "categories": [
-    "astro-ph.SR"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.41303",
-   "pdf": "https://arxiv.org/pdf/2612.41303",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.41350",
-   "title": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
-   "authors": [
-    "S. Shahaf",
-    "K. El-Badry",
-    "H. -W. Rix",
-    "L. Betancourt",
-    "M. Fouesneau",
-    "C. Lam",
-    "J. Li",
-    "K. Maltsev",
-    "J. M\\\"uller-Horn",
-    "B. Pennell",
-    "D. Rowan",
-    "C. Shariat",
-    "M. Stoop"
-   ],
-   "abstract": "Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole formation. We test whether a faint star 358 mas from a dormant black-hole binary found in Gaia DR4 is bound to it, and measure its properties. The star is about 3.6 mag fainter than the luminous primary in the Gaia catalog. Gaia flags its astrometry as unreliable, but the star is visible in individual DR4 epoch images. We fit both stars in the epoch images of the primary to measure their along-scan separation in each of 65 transits. We combine these measurements with the orbit of the primary and a resolved Euclid VIS image to determine the relative motion of the tertiary. The proper motion of the tertiary relative to the binary barycenter is $(-0.1 \\pm 0.8, -1.4 \\pm 0.9)$ mas yr$^{-1}$, consistent with zero and compatible with a bound orbit. The photometry of the tertiary is consistent with a low-mass, metal-poor main-sequence star at the distance of the binary. The small angular separation and the common proper motion of the two stars along an unusual Galactic trajectory strongly favor a physical association. The tertiary is most likely bound, at a projected separation of about 400 au, making the system a hierarchical triple. The proper motion and parallax alone imply halo-like kinematics. The system resembles Gaia BH3 in its high black-hole mass, its metal-poor luminous companion and its Galactic motion. We show that Gaia epoch images can recover the relative motion of close companions even when blending compromises their catalog astrometry.",
-   "categories": [
-    "astro-ph.SR",
-    "astro-ph.GA"
-   ],
-   "primary": "astro-ph.SR",
-   "feed": "astro-ph.SR",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.41350",
-   "pdf": "https://arxiv.org/pdf/2612.41350",
-   "feeds": [
-    "astro-ph.SR"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40184",
-   "title": "A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases",
-   "authors": [
-    "Sehaj Hitesh Chawla"
-   ],
-   "abstract": "Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct. We derive one from a comparison with the Asteroid Lightcurve Database (LCDB). For the 3696 asteroids with the most reliable LCDB periods (quality U=3), 76% of the DR4 periods are correct: 88% for amplitudes above 0.5 mag but less than 35% below 0.15 mag. Two errors are systematic. An ellipsoid has two maxima per rotation, so a single-peaked lightcurve is fitted at twice the true period. Of the periods that are correct or doubled, 7.5% are doubled at amplitudes below 0.2 mag and 0.3% above 0.3 mag; all nine tidally locked satellites have doubled periods. Aliases of the 6 h spin period of Gaia affect 11% of the asteroids with periods of 2.4-4 h. For every period we publish a reliability score, the calibrated probability that it agrees with the LCDB, from a classifier trained on DR4 catalog columns for the 15,568 asteroids with LCDB periods of quality U>=2 (area under the ROC curve 0.90 for U=3). A score of at least 0.8 keeps 59% of the U=3 asteroids, 95% of them with correct periods; the unflagged solutions are 60%, of which 85% are correct. The score rejects almost all DR4 periods above 200 h, although about a fifth of them are correct. For the other 39,920 DR4 periods it predicts a success rate of about 50%, an estimate that may be biased in either direction.",
-   "categories": [
-    "astro-ph.EP"
-   ],
-   "primary": "astro-ph.EP",
-   "feed": "astro-ph.EP",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40184",
-   "pdf": "https://arxiv.org/pdf/2612.40184",
-   "feeds": [
-    "astro-ph.EP"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40250",
-   "title": "Tianwen-2 target (469219) Kamo'oalewa is most consistent with an enstatite achondrite",
-   "authors": [
-    "Matthew R. M. Izawa",
-    "Jessica M. Sunshine",
-    "Edward A. Cloutis",
-    "Daniel M. Applin"
-   ],
-   "abstract": "(469219) Kamo'oalewa, the Tianwen-2 sample-return target, has been interpreted from telescopic data as lunar ejecta, a space-weathered primitive ordinary chondrite, or an enstatite-oldhamite assemblage, as found in enstatite achondrites (aubrites), from melted bodies with iron-poor silicates. We compared 1894 reflectance spectra with Kamo'oalewa's in brightness, in spectral shape, and in two bands: the 2 $\\mu$m band, which Kamo'oalewa lacks, and the band near 1 $\\mu$m, reported as faint in its James Webb Space Telescope spectrum. Among rock surfaces, the nearest laboratory form for a body this small, and bright enough for the lower limit of its modeled albedo, 12 of 13 aubrite spectra have no 2 $\\mu$m band and at most a weak band near 1 $\\mu$m, against none of 23 lunar spectra and none of three ordinary chondrite spectra. Enstatite chondrites are too dark, and among powders, some lunar impact melts and fine soil come nearly as close as aubrites. An enstatite-oldhamite assemblage such as an aubrite is most consistent with Kamo'oalewa, whether its reported band near 1 $\\mu$m is real or an artifact. In a returned sample, it would be recognized by nearly FeO-free enstatite and by oldhamite, which is best kept from moisture until examined.",
-   "categories": [
-    "astro-ph.EP"
-   ],
-   "primary": "astro-ph.EP",
-   "feed": "astro-ph.EP",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40250",
-   "pdf": "https://arxiv.org/pdf/2612.40250",
-   "feeds": [
-    "astro-ph.EP"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40733",
-   "title": "A Four Martian Years Climatology of the Vertical Properties of Martian Water Ice Clouds with TGO/ACS MIR",
-   "authors": [
-    "Stcherbinine",
-    "Aur\\'elien",
-    "Petzold",
-    "Guillaume",
-    "Montmessin",
-    "Franck",
-    "Vincendon",
-    "Mathieu",
-    "Wolff",
-    "Michael",
-    "Baggio",
-    "Lucio",
-    "Korablev",
-    "Oleg",
-    "Fedorova",
-    "Anna",
-    "Trokhimovskiy",
-    "Alexander",
-    "Lacombe Gaetan"
-   ],
-   "abstract": "We use solar occultation data from the Mid-InfraRed (MIR) channel of the Atmospheric Chemistry Suite (ACS) instrument onboard the ExoMars Trace Gas Orbiter (TGO) to monitor the properties of Martian water ice clouds as a function of altitude over more than four Martian years (MYs), from $L_s$=163{\\deg} in MY 34 to $L_s$=285{\\deg} in MY 38. Using a methodology previously developed on a smaller dataset at the beginning of the mission, we retrieve the effective radii of the water ice crystals of the clouds, as well as their extinction, with a vertical resolution of a few kilometers. We showed that the different MYs exhibit the same seasonal and latitudinal variations of the clouds' properties, with the maximum altitude for water ice varying sinusoidally between ~50 km at aphelion ($L_s$~90{\\deg}) and ~80 km at perihelion ($L_s$~270{\\deg}). The repeatability of the seasonal pattern highlights the unique impact of the Global Dust Storm (GDS) that occurred in MY 34, and which is the only time when ACS has detected clouds up to 100 km and above, i.e., 20 km higher than the maximum altitude during a regular year. Plus, we observed a variation in the altitude of the clouds over the day during the first half of the year, which depends on the hemisphere. Finally, we compare our results with the predictions of the latest version (6) of the Mars Planetary Climate Model (PCM), which shows a good agreement overall for the altitude of the clouds over MY 35 to MY 37.",
-   "categories": [
-    "astro-ph.EP"
-   ],
-   "primary": "astro-ph.EP",
-   "feed": "astro-ph.EP",
-   "announce_type": "new",
-   "link": "https://arxiv.org/abs/2612.40733",
-   "pdf": "https://arxiv.org/pdf/2612.40733",
-   "feeds": [
-    "astro-ph.EP"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40859",
-   "title": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations",
-   "authors": [
-    "Raj Thilak Rajan",
-    "Jasmina Lazendic-Galloway",
-    "Richard Heusdens",
-    "Mark J. Bentum"
-   ],
-   "abstract": "Accurate navigation and timing on Earth and in near-Earth space rely primarily on global navigation satellite systems (GNSS), whose signals are degraded in obstructed environments, vulnerable to jamming and spoofing, and unavailable in deep space. Pulsars, i.e., pulsating neutron stars, offer a complementary solution as natural beacons: the times of arrival (TOAs) of pulses from several pulsars with known timing models yield the position, velocity and clock offset of the receiver. Radio pulsar navigation has historically been seen as less plausible than its X-ray counterpart, due to the need for large antennas. We revisit it from a system-level perspective for terrestrial and space platforms, and argue that the radio band offers a larger pulsar population, a mature timing infrastructure, coherent signal processing and ground testability. We present a receiver architecture, from antenna to navigation filter, and relate its subsystems to the radiometer equation. In particular, we propose a pulsar-gated and whitened array processing approach, which estimates the steering vectors of bright pulsars under strong radio-frequency interference, enabling both beamforming and attitude estimation with a single array. For an example vehicle-mounted array of 8 m$^2$, the brightest pulsars yield a range error of approximately 1-2 km within one hour, which can bound inertial navigation drift along the line of sight or discipline the on-board clock, whereas a standalone solution i.e., position and clock from at least four pulsars, requires larger apertures.",
-   "categories": [
-    "eess.SP",
-    "astro-ph.IM"
-   ],
-   "primary": "eess.SP",
-   "feed": "astro-ph.IM",
-   "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.40859",
-   "pdf": "https://arxiv.org/pdf/2612.40859",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40862",
-   "title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
-   "authors": [
-    "G. M. R. Barbosa",
-    "Y. Zheng",
-    "M. Cavagli\\`a",
-    "O. D. Aguiar"
-   ],
-   "abstract": "Machine learning techniques have emerged as powerful tools across various scientific contexts, including gravitational-wave data analysis. Their application can improve the characterization of the search background and suppress transient noise artifacts, thereby refining searches for gravitational-wave signals. To date, gravitational-wave sources directly observed by ground-based interferometers have been associated only with compact binary coalescences. The search for gravitational waves from core-collapse supernovae (CCSNe), expected as burst transients, remains particularly challenging because of the complex and highly variable nature of their signals, which limits the applicability of matched-filtering techniques. Furthermore, gravitational-wave detectors do not operate jointly at all times; therefore, a nearby CCSN may occur while only a single interferometer is active, preventing the use of inter-detector coincidence and coherence information. In this work, we investigate a neural-network approach for single-interferometer CCSN searches based on coherent WaveBurst trigger-level information. Simulated CCSN signals are injected into single-interferometer LIGO data, and a Multi-Layer Perceptron is trained to distinguish signal-like triggers from transient noise. Across three SNR-filtered configurations, the classifiers achieve $F_1$-scores between 0.95 and 0.98 and ROC-AUC values between 0.9972 and 0.9993. The method is further applied to LIGO Livingston triggers associated with SN~2023ixf, demonstrating its use as a computationally lightweight classification and triage stage for single-interferometer CCSN burst searches.",
-   "categories": [
-    "gr-qc",
-    "astro-ph.IM"
-   ],
-   "primary": "gr-qc",
-   "feed": "astro-ph.IM",
-   "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.40862",
-   "pdf": "https://arxiv.org/pdf/2612.40862",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40905",
-   "title": "Fractional Bayes Factor in Gravitational-Wave Model Comparisons",
-   "authors": [
-    "Ziming Wang",
-    "Junjie Zhao",
-    "Lijing Shao"
-   ],
-   "abstract": "Bayesian methods are widely used in gravitational-wave (GW) data analysis, with Bayes factors (BFs) canonically quantifying the relative support for competing models. Under weak prior information, the BF can depend strongly on the prior even when the parameter posteriors are nearly unchanged, especially in searches for additional physical effects. For the first time, we apply the fractional Bayes factor (FBF) to GW data analysis, where priors trained with a fractional power of the likelihood and models are compared with the remaining. In two examples of testing gravity, the FBF reduces the 100-fold BF variation---across two orders of magnitude in the uniform prior width---to about twofold with a training strength near the detection threshold, while retaining appropriate responses to the injected deviations and noise. We examine how the training fraction affects model comparison and how to choose it for events with different signal-to-noise ratios (SNRs). We recommend a logarithmic growth of the squared training SNR with the total SNR, ensuring consistency under both hypotheses and preserving the leading asymptotic scaling of the ordinary BF in the high-SNR limit. Our studies establish the FBF as a practically useful tool for GW model comparison under weak prior information, thus amending the pitfall from the use of BFs.",
-   "categories": [
-    "gr-qc",
-    "astro-ph.HE",
-    "astro-ph.IM"
-   ],
-   "primary": "gr-qc",
-   "feed": "astro-ph.IM",
-   "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.40905",
-   "pdf": "https://arxiv.org/pdf/2612.40905",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.40906",
-   "title": "Weighing Models with Gravitational Waves under Prior Uncertainty",
-   "authors": [
-    "Ziming Wang",
-    "Junjie Zhao",
-    "Lijing Shao"
-   ],
-   "abstract": "In Bayesian model comparison, uncertainty in prior choice can confuse relative model support even when parameter constraints are largely unaffected. For the first time, in the gravitational-wave data analysis we implement the fractional Bayes factor (FBF), training priors with part of the likelihood and comparing models with the rest. Across prior-width scans in simulated and real GW231028 data, training at an effective signal-to-noise ratio near the detection threshold reduces 100-fold Bayes-factor variations to within a factor of two. At the same time, the FBF retains sensitivity to genuine deviations, waveform mismatches, and shared-parameter volume effects. Controlled analyses link the volume effects to the modest support for modified energy-momentum dispersion in GW231028, providing a model-level complement to posterior-based diagnostics.",
-   "categories": [
-    "gr-qc",
-    "astro-ph.HE",
-    "astro-ph.IM"
-   ],
-   "primary": "gr-qc",
-   "feed": "astro-ph.IM",
-   "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.40906",
-   "pdf": "https://arxiv.org/pdf/2612.40906",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.41149",
-   "title": "Ultra-stable cavity coupled with a dark matter scalar field with quadratic, quartic and sombrero potentials",
-   "authors": [
-    "Yara Hariri",
-    "Pierre Roset",
-    "Jacques Millo",
-    "David Viennot",
-    "Jonathan Gillot"
-   ],
-   "abstract": "Astronomical observations indicate the presence of an unknown form of matter in the Universe within the framework of the $\\varLambda$CDM model. Dark matter research spans a broad range of energy scales, from massive compact objects to ultra-light scalar fields, the latter forming the focus of this work. Ultra-light scalar fields are hypothesized to induce variations in the length of material objects while leaving the speed of light unaffected. Consequently, Fabry-Perot cavities provide particularly suitable instruments for detecting ultra-light dark matter, as length fluctuations of the cavity translate into measurable frequency shifts of a laser stabilized to it. Dark matter scalar fields are usually modeled with a harmonic potential, however, the only detected scalar field yet - the Higgs field - presents a ``sombrero'' potential which is a combination of harmonic and quartic terms. In this work, we explore the consequences of dealing with different types of potentials (quadratic, quartic and sombrero) and we emphasize that the anharmonicity of the potential increases the sensitivity of the ultra-stable cavity. We apply these findings to an ultra-stable silicon cavity in development at FEMTO-ST, designed to probe ultra-light dark matter in the $10^{-10}$~eV energy range.",
-   "categories": [
-    "hep-ph",
-    "astro-ph.IM",
-    "gr-qc",
-    "hep-th",
-    "physics.ins-det"
-   ],
-   "primary": "hep-ph",
-   "feed": "astro-ph.IM",
-   "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.41149",
-   "pdf": "https://arxiv.org/pdf/2612.41149",
-   "feeds": [
-    "astro-ph.IM"
-   ],
-   "matched": {
-    "keywords": [],
-    "authors": []
-   },
-   "is_match": false
-  },
-  {
-   "id": "2612.41000",
-   "title": "The SpecCLIP Gaia DR4 Catalog I: Model Adaptation, Stellar Atmospheric Parameters, and Chemical Abundances",
-   "authors": [
-    "Hongrui Gu",
-    "Bowen Zhang",
-    "Yang Huang",
-    "Chuanjie Zheng",
-    "Xiaosheng Zhao",
-    "Shunhong Deng",
-    "Qikang Feng",
-    "Shenglan Sun",
-    "Ruizheng Jiang",
-    "Dongwei Fan",
-    "Yangming Lin",
-    "Timothy C. Beers",
-    "Kai Xiao",
-    "Jifeng Liu"
-   ],
-   "abstract": "We present a catalog of stellar atmospheric parameters, chemical abundances, and interstellar extinction for over 1.45 billion stars in Gaia Data Release 4, derived from Gaia XP spectra using SpecCLIP. We validate the derived parameters against independent reference data sets and demonstrate the scientific utility of the catalog. Comparisons with GALAH yield scatters of 116 K, 0.138 dex, 0.073 dex, 0.066 dex, and 0.083 dex in Teff, log g, [Fe/H], [alpha/Fe], and [C/Fe], respectively. Further validation using ultra-wide binaries and Galactic star clusters, together with comparisons against metallicity estimates from the Pristine survey, supports the reliability of the SpecCLIP metallicity estimates across a broad range of stellar parameters, extending down to about -3.5 dex. The XP-based reddening estimates also achieve a precision generally better than 0.02~mag in E(BP-RP) for stars with high signal-to-noise XP spectra. Comparisons with dedicated [C/Fe] estimation methods suggest that SpecCLIP provides reliable carbon abundance estimates and effectively identifies carbon-enhanced metal-poor stars. We further establish empirical relations that characterize the uncertainties in Teff, logg, and [Fe/H] as a function of the mean signal-to-noise ratio of the XP spectra. This catalog provides an unprecedented resource for detailed studies of the structure, formation, and evolution of the Milky Way.",
+    "Bingqiu Chen",
+    "Haibo Yuan",
+    "Jian Gao"
+   ],
+   "abstract": "The three-dimensional (3D) distribution of interstellar dust is fundamental to studies of star formation, Galactic structure, and the correction of stellar extinction. We use Gaia DR4 parallaxes and XP reddenings to construct a 3D dust density map and study dust structures within 5 kpc of the Sun. We calibrate the Gaia DR4 XP reddenings against LAMOST star-pair measurements, accounting for systematic variations with stellar parameters and apparent magnitude. Using the calibrated reddenings and parallaxes of about 504 million stars, we reconstruct the 3D dust density distribution on a grid extending to 12 kpc from the Sun. We use a multiscale Bayesian model that accounts for uncertainties in both stellar distances and reddenings. Our all-sky maps of dust density and cumulative reddening use a 3.44' angular grid and 512 radial shells centered on the Sun. The first shell spans 0 - 50 pc, and the remaining 511 are logarithmically spaced from 50 pc to 12 kpc. The repository for the maps and query tool is https://nadc.china-vo.org/res/r101967/. Within 5 kpc, dense clouds trace kiloparsec-scale lanes separated by low-density cavities. Our dust density map clearly resolves filamentary structures in nearby molecular clouds. For the 3.05 million stars in the final test sample, stellar reddenings exceed map predictions by a median of only 0.94 mmag. For 2.80 million stars within 1.25 kpc, our map shows the closest agreement with spectroscopic star-pair reddenings among the five maps compared, with a normalized median absolute deviation of only 24 mmag. The all-sky 3D maps, conditional uncertainties, and query interface presented here provide a uniform resource for extinction correction, studies of Galactic dust lanes and spiral arms, and tests of stellar feedback.",
    "categories": [
     "astro-ph.GA",
     "astro-ph.SR"
@@ -942,8 +350,99 @@
    "primary": "astro-ph.GA",
    "feed": "astro-ph.SR",
    "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.41000",
-   "pdf": "https://arxiv.org/pdf/2612.41000",
+   "link": "https://arxiv.org/abs/2612.46992",
+   "pdf": "https://arxiv.org/pdf/2612.46992",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [
+     "spectroscop"
+    ],
+    "authors": []
+   },
+   "is_match": true
+  },
+  {
+   "id": "2612.45909",
+   "title": "Accurate extended modified-gradient methods for meshless magnetohydrodynamics",
+   "authors": [
+    "Xiongbiao Tu",
+    "Yusong Xiao",
+    "Fei Liu",
+    "Qiao Wang",
+    "Liang Gao"
+   ],
+   "abstract": "We study the issue of preserving the divergence-free condition of the magnetic field in meshless magnetohydrodynamics (MHD). We present an extended modified-gradient (EMG) meshless scheme that effectively controls magnetic divergence errors. Specifically, we implement the reconstructed magnetic field correction using a Jacobi iteration scheme. We confirm through several numerical experiments, including linear wave, shock tubes, vortices, magnetic field advection, and self-gravitating core collapse, that the EMG method can effectively and quantitatively control divergence errors. Compared with the Powell, Dedner, and CG methods, the numerical results show that our method exhibits lower numerical dissipation than CG and Dedner and can stably resolve long-term fluid structures.",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.SR",
+    "math-ph",
+    "math.MP",
+    "physics.flu-dyn"
+   ],
+   "primary": "astro-ph.IM",
+   "feed": "astro-ph.IM",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.45909",
+   "pdf": "https://arxiv.org/pdf/2612.45909",
+   "feeds": [
+    "astro-ph.IM",
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46778",
+   "title": "Spotlights in the sky: a transdimensional Gaussian-Beam framework for mapping the Gravitational Wave Background with Pulsar Timing Arrays",
+   "authors": [
+    "Kushagra N. Nag",
+    "Nihan S. Pol"
+   ],
+   "abstract": "Characterizing anisotropy in the gravitational Wave background (GWB) is crucial for understanding its physical origin. Current pulsar timing array (PTA) anisotropy searches typically employ fixed basis decompositions with a priori truncation, imposing an angular resolution that is not adapted to the information content of the PTA data. We present a data-driven approach to GWB map making using a transdimensional Gaussian beam framework, in which the resolution, strength, location, and number of anisotropic structures are inferred directly from the data. Through injection-recovery studies with both idealized and realistic PTA simulations, we demonstrate that the framework reliably recovers anisotropic signals while allowing the data to determine the appropriate model complexity and angular resolution. We also demonstrate the sensitivity of model selection to the choice of a Signal-to-Noise ratio prior, while showing that the reconstructed angular power distribution remains robust. Our transdimensional Bayesian framework jointly enables parameter estimation and model selection, while null-hypothesis testing provides an independent assessment of detection significance.",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "primary": "astro-ph.IM",
+   "feed": "astro-ph.IM",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46778",
+   "pdf": "https://arxiv.org/pdf/2612.46778",
+   "feeds": [
+    "astro-ph.IM"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.45427",
+   "title": "Multiband deep radio survey of stellar objects in the Sco OB1 field",
+   "authors": [
+    "P. Benaglia",
+    "A. Saha",
+    "A. Tej",
+    "N. L. Maza",
+    "J. M. Paredes",
+    "M. De Becker",
+    "B. Marcote"
+   ],
+   "abstract": "Large radio surveys are an ideal tool for studying stellar populations at different stages of evolution. When conducted across multiple frequency bands, they enable the study of radiation mechanisms in the radio sources. They are particularly rare at low frequencies, where non-thermal emission is expected to be detectable and related processes can be studied. Our goals are to produce a catalogue of radio sources towards the Sco OB1 association in the low-frequency bands and conduct a detailed investigation of specific types of sources, with special focus on stellar objects that could potentially be high-energy sources. We used the Giant Metrewave Radio Telescope at the 323-MHz and 608-MHz bands. The images obtained were supplemented with publicly available images from the Australian Square Kilometre Array Pathfinder from 887.5 MHz to 1655 MHz. We searched for radio emission at the coordinates of certain groups of stellar objects, evaluating the possibility of physical associations. We compiled a catalogue of sources that exhibited a S/N of 5sigma or above at 323 MHz and 608 MHz, with 274 and 97 sources, respectively; 62 sources were detected in both bands. The majority shows no counterparts in the SIMBAD database. We identified three radio sources potentially associated with young stellar object candidates (YSOs), pulsars and Wolf-Rayet stars with indications of non-thermal emission. Some 323-MHz sources showed inter-day variability. We provide detection limits for 54 early-type stars in the field. Our study reveals that most stellar sources remain undetected below the mJy level. This could be due to the dominance of thermal emitters, which are expected to be much fainter at sub-gigahertz bands. Nevertheless, the discovery of 3 YSO candidates, 2 with non-thermal emission, highlights the value of wide-field MHz surveys and motivates further studies of heir emission mechanisms (abridged).",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.45427",
+   "pdf": "https://arxiv.org/pdf/2612.45427",
    "feeds": [
     "astro-ph.SR"
    ],
@@ -954,26 +453,606 @@
    "is_match": false
   },
   {
-   "id": "2612.41385",
-   "title": "A third flare from AT 2021aeuk: brighter, longer, final?",
+   "id": "2612.45464",
+   "title": "Luminous red novae: outer lobe overflow and the uncertainty in progenitor masses",
    "authors": [
-    "E. Concepci\\'on",
-    "J. Majumdar",
-    "T. Petrushevska",
-    "P. J. Pessi",
-    "M. Gromadzki",
-    "{\\L}. Wyrzykowski",
-    "T. Jankovi\\v{c}",
-    "P. J. Miko{\\l}ajczyk",
-    "G. Damljanovic",
-    "S. Fi\\c{s}ek",
-    "F. Gen\\c{c}",
-    "A. Popowicz",
-    "A. J. Pucek",
-    "M. Stojanovic",
-    "Y. Stsefanenka"
+    "Natalia Ivanova",
+    "Divjot Sachdeva"
    ],
-   "abstract": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gaia DR4 data covering the first flare and its precursor. We study the colour evolution, timescales and characteristics of the transient in the context of reported relations for repeating events. Results. We estimate the new flare to be near peak. The flare is significantly brighter and longer than the previous ones. It shows a bump in its rise that shows similarities with the first flare's precursor. Its regular recurrence time and average rise time align it with the estimated relations. It shows a similar correlation between timescales and black hole mass as other repeating TDE candidates. Conclusions. We strongly encourage continued monitoring and analysis of this remarkable event as it could help understand the true nature of repeating flares. If this flare is not the last one, given the calculated recurrence time, a fourth flare will appear in July 2030.",
+   "abstract": "The masses of luminous red nova progenitors are inferred from archival photometry, and yellow supergiant progenitors are commonly interpreted as donors that have faded on the way to a delayed dynamical instability. We follow donors of 1 to $40\\,M_\\odot$ at mass ratios of 4, 6, and 10, including mass and angular momentum loss through $L_2$, until they reach the outer lobe at $L_3$ or the mass transfer rate runs away. Massive extended donors reach $L_3$ and hardly change. Only such donors match the four most luminous yellow supergiant progenitors, for which the fading interpretation fails within our grid. Lower mass giants reach $L_3$ but brighten, mostly in the last year, and resemble stars up to three times as massive. Compact donors run away first, fade, and resemble stars of one half to one third of their mass. The same position is thus reached by donors with masses differing by up to a factor of five. The interval between the archival image and the outburst reduces this ambiguity. The images of the giants predate their brightening, excluding the brightened donors and sometimes favouring substantially more massive donors that have faded. Donors that reach $L_3$ can account for every matched progenitor. Outflows through $L_2$ last years to centuries and may shape the precursors. Their emission can outshine faded donors, potentially biasing the identified progenitors towards donors that reach $L_3$. Progenitors are expected to avoid the hot, luminous part of the HR diagram.",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.45464",
+   "pdf": "https://arxiv.org/pdf/2612.45464",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.45771",
+   "title": "On the Interpretation of Gaussian Separation for Solar Magnetic Fields",
+   "authors": [
+    "Michael S. Wheatland",
+    "Abhinav G. Iyer"
+   ],
+   "abstract": "The Gaussian separation method (C.F. Gauss 1839; G. Backus 1986; P.W. Schuck et al. 2022; B.T. Welsch et al. 2026) represents the solar photospheric magnetic field $\\mathbf{B}$ (neglecting a constant component) as $\\mathbf{B} = \\mathbf{B}^{>}+\\mathbf{B}^{<}+\\mathbf{B}^{T}$, where $\\mathbf{B}^{>}$ is attributed to currents above the photosphere, $\\mathbf{B}^{<}$ is due to currents below, and $\\mathbf{B}^{T}$ is a toroidal component attributed to currents crossing the photosphere. However, we show that interpreting $\\mathbf{B}^{>}$ and $\\mathbf{B}^{<}$ independently of $\\mathbf{B}^{T}$ involves unphysical currents above and below the photosphere, respectively. The correct physical interpretation is that currents above the photosphere produce the photospheric field $\\mathbf{B}^{>}+\\frac{1}{2}\\mathbf{B}^{T}$, and currents below produce the photospheric field $\\mathbf{B}^{<}+\\frac{1}{2}\\mathbf{B}^{T}$. Because photospheric currents may extend up into the corona where they may energize solar activity, this distinction is critical for the correct application of Gaussian separation in the solar context.",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.45771",
+   "pdf": "https://arxiv.org/pdf/2612.45771",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46164",
+   "title": "Seismic Response of the Solar Atmosphere to Magnetic Flux Emergence",
+   "authors": [
+    "Robert Sych",
+    "Zhe Xu"
+   ],
+   "abstract": "We present a multiwavelength study of the seismic response of the solar atmosphere to the magnetic flux emergence and the formation of active region NOAA 13641. The data collected by the Solar Dynamics Observatory during the period from April 12 to April 15, 2024, were analyzed. Data analysis was performed using pixel-by-pixel wavelet filtering of images at different wavelengths. A relationship of oscillation power was established depend from the period and the photospheric magnetic field strength by constructing B-P diagrams. Low-frequency components were found to appear one day before the first visible signs of the active region. High-frequency components appear later, indicating a sequential transition of wave disturbances from lower to higher frequencies. Acoustic halos associated with magnetic fields at the boundaries of the facular region and penumbrae were detected. Their first appearance coincided with an increase in the magnetic field variation above background values. The observed decrease in the oscillation period during the transition from the facular region to the sunspot umbra can be explained by the dependence of the cutoff frequency of slow magnetoacoustic waves on the field inclination. The study reveals a connection between the evolution of the magnetic field, the spatial structure of the sources, and their helioseismic signatures.",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46164",
+   "pdf": "https://arxiv.org/pdf/2612.46164",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46364",
+   "title": "Analytical Diagnostics of Scattering Polarization in the Na I D$_2$ and Sr I 4607 \\AA\\ Solar Lines",
+   "authors": [
+    "Rana Alselami",
+    "Saleh Qutub",
+    "Moncef Derouich"
+   ],
+   "abstract": "The linear polarization observed in the second solar spectrum provides a sensitive diagnostic of weak and unresolved magnetic fields in the quiet solar atmosphere. We develop an analytical density-matrix treatment of scattering polarization in the Na I D$_2$ (5890 \\AA) and Sr I (4607 \\AA) resonance lines, representing two distinct atomic systems with nonzero and zero electron spin, respectively. The statistical equilibrium equations are solved analytically, accounting for anisotropic radiative pumping, collisions with neutral hydrogen, and the Hanle effect in a magnetic field of arbitrary orientation. For Na I, the populations of the two upper fine-structure levels are explicitly coupled through collisional transfer, with radiative excitation through both D$_1$ and D$_2$ transitions, while hyperfine structure is neglected. We obtain closed-form expressions for the rank-two atomic alignment, $\\rho^2_0(\\theta_B)$, as a function of magnetic-field inclination, and average them analytically over isotropically distributed microturbulent field directions. The solutions reveal an important distinction between the two systems: for the spin-zero Sr I transition, the collisional relaxation of atomic alignment is governed solely by the depolarization rate $D^{(2)}$, whereas for Na I D$_2$ it involves both $D^{(2)}$ and fine-structure population-transfer rates. Moreover, population redistribution between the Na I fine-structure levels introduces an additional contribution to the fractional alignment. The expressions explicitly separate the effects of radiative anisotropy, collisional relaxation, population transfer, and magnetic precession on the atomic alignment and emergent linear polarization $Q/I$. This framework provides a unified analytical description of the Hanle effect for these two systems and useful benchmarks for more comprehensive non-LTE polarized radiative-transfer calculations.",
+   "categories": [
+    "astro-ph.SR",
+    "physics.atom-ph"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46364",
+   "pdf": "https://arxiv.org/pdf/2612.46364",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46464",
+   "title": "Probing Be-Disk Structure and the Disk Contribution to the Optical-NIR Continuum of LS I +61 303 with DOT/TANSPEC",
+   "authors": [
+    "Sayantan Bhattacharya",
+    "Sudip Bhattacharyya",
+    "Aman Kaushik",
+    "Tarak Chand",
+    "Koshvendra Singh",
+    "Saurabh Sharma"
+   ],
+   "abstract": "We present optical-near-infrared (0.55-2.4 $\\mu$m) TIFR-ARIES Near-infrared Spectrometer (TANSPEC) spectra of the $\\gamma$-ray binary LS I +61 303 from the 3.6 m Devasthal Optical Telescope (DOT) on 2026 February 12 and 27 ($\\phi_{\\rm TG}=0.68\\pm0.07$ and $0.25\\pm0.07$); only the second is flux calibrated. Both observations show double-peaked H$\\alpha$ (EW $\\approx -11$ to $-12$ A) and He I $\\lambda$10830 (EW $\\approx -12$ to $-15$ A) emission, with He I peaks 1.2-1.3 times further apart, indicating a more compact line-forming region or line opacity. For the assumed stellar radius ($6.7\\pm0.9$ $R_\\odot$) and distance ($2.55\\pm0.20$ kpc), a reddened B0 V photosphere falls well short of the observed energy distribution; an empirical disk excess supplies 33-44% of the $V$-band and 65-75% of the $K$-band light, depending on the unmeasured stellar radius. The H$\\alpha$ peak separation gives a Keplerian disk radius of 13-54 $R_\\odot$ for inclinations of 25-60$^\\circ$, and equivalent-width relations give 31-54 $R_\\odot$, against a periastron separation of 42-44 $R_\\odot$ ($e=0.54$) or $\\geq72$ $R_\\odot$ ($e\\leq0.2$); the absence of Type I-like X-ray outbursts is uninformative about the compact object unless the disk is large and the orbit eccentric. After anchoring the wavelength scales to telluric lines, the 12 February profiles show extra red emission at $\\approx +440$-480 km s$^{-1}$ in both lines, at the phase of a reported H$\\alpha$ shoulder but a tenth as strong and half as wide in H$\\alpha$; it is a single-epoch candidate.",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.HE"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46464",
+   "pdf": "https://arxiv.org/pdf/2612.46464",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46467",
+   "title": "Thorium Abundances in Planet-Hosting Stars",
+   "authors": [
+    "Anupma Choudhary",
+    "Pallavi Saraf",
+    "C. Swastik",
+    "B. S. Kushvah",
+    "Maheswar Gopinathan"
+   ],
+   "abstract": "To understand the formation and composition of planetary systems, it is essential to study the chemical abundance of heavy elements in their host stars, particularly thorium ($\\mathrm{Th}$), a long-lived radioactive actinides and a major source of radiogenic heating that goverens the long-term evolution of planets. In this study, we have estimated $\\mathrm{Th}$ abundances for planet-hosting stars from the HARPS-GTO planet search program \\textbf{in} FGK dwarf stars through comprehensive spectral synthesis of $\\mathrm{Th\\,II}\\ (4019.129\\,\\text{\\AA})$ spectral line. We had performed continuum normalisation and radial velocity corrections to the high resolution spectra $(R \\approx 115{,}000)$, and performed LTE spectral synthesis using TSFitPy and MARCS stellar atmosphere models. We find that with an increase in $[\\mathrm{Fe}/\\mathrm{H}]$, $[\\mathrm{Th}/\\mathrm{Fe}]$ decreases, which indicates that younger stars have lower $[\\mathrm{Th}/\\mathrm{Fe}]$ compared to older stars. We also find that giant-planet-hosting stars have lower $\\mathrm{Th}$ abundance. This behaviour is consistent with the evolution of $\\alpha$-elements, suggesting that thorium primarily traces Galactic chemical evolution rather than playing a significant role in rapid planetary core formation. This study provides new observational constraints on the evolution of $r$-process elements in the Galactic disk and highlights thorium as a complementary chemical tracer connecting stellar nucleosynthesis with planetary composition.",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.EP"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46467",
+   "pdf": "https://arxiv.org/pdf/2612.46467",
+   "feeds": [
+    "astro-ph.SR",
+    "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46639",
+   "title": "Unveiling the spatial relationship between hard X-ray footpoint sources and electric currents in solar flares",
+   "authors": [
+    "Hao Wu",
+    "Jinhan Guo",
+    "Rui Liu",
+    "Yang Guo"
+   ],
+   "abstract": "Hard X-ray (HXR) emission provides a key diagnostic of non-thermal electron acceleration, transport, and precipitation during solar flares. Therefore, understanding the spatial distribution of HXR sources is essential for revealing the acceleration mechanism and transport of electrons during flares. Recent statistical studies have revealed that conjugate HXR footpoint sources are generally asymmetric, with their intensity asymmetry strongly correlated with the ratio of unsigned vertical electric currents at the two footpoints. However, the spatial relationship between electric current systems and HXR sources remains poorly investigated in numerical simulations. To this end, magnetohydrodynamic (MHD) simulations are performed to model the eruption process, coupled with test-particle method based on the guiding-center approximation (GCA) to investigate the associated electron acceleration and transport. The simulation results reproduce double spatially distinct HXR sources, with the stronger and weaker sources nearly co-spatial with the direct-current (DC) and return-current (RC) regions, respectively. Furthermore, the large-scale magnetic fields surrounding the core sunspot are found to be able to enhance the RC and its associated HXR emission, thereby forming double HXR sources. As such, this work establishes a connection between the magnetic configuration, electric-current systems, and HXR sources, revealing the significant role of electric-current systems in determining the acceleration and redistribution of electrons during solar flares.",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46639",
+   "pdf": "https://arxiv.org/pdf/2612.46639",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.47151",
+   "title": "Euclid DR1 Legacy Science on Ultracool Dwarfs: A Photometric Study of the Wide Survey",
+   "authors": [
+    "M. \\v{Z}erjal",
+    "N. Vitas",
+    "J. Olivares",
+    "C. Dominguez-Tagle",
+    "S. Tsilia",
+    "E. L. Mart\\'in",
+    "N. Lodieu",
+    "R. Tata",
+    "B. Riaz",
+    "N. Hu\\'elamo",
+    "S. Mu\\~noz Torres",
+    "N. Sedighi",
+    "N. Phan-Bao",
+    "J. -Y. Zhang"
+   ],
+   "abstract": "We present the first photometric catalogue of ultracool dwarf (UCD) candidates from the Euclid Wide Survey (EWS), covering about 1900 deg$^2$ in \\textit{Euclid} Data Release 1 (DR1). It contains 26577 L and 1487 T dwarf candidates, most of which are new: 84% of the L dwarfs and 73% of the T dwarfs have no counterpart in the literature. We selected the candidates with Gaussian mixture models of UCDs and of background sources in the colour-colour space of all four Euclid bands, $I_\\mathrm{E}$, $Y_\\mathrm{E}$, $J_\\mathrm{E}$, and $H_\\mathrm{E}$, trained on known UCDs with spectral types from Euclid spectra and from the literature, and estimated photometric spectral types from the same colours. The catalogue reaches about 1 kpc for early L dwarfs and 200 pc for early T dwarfs. In the 53 deg$^2$ of the deeper Euclid Deep Survey (EDS), we found a further 5326 L dwarf and 1423 T dwarf candidates, which reach about 2 kpc for early L dwarfs and 500 pc for T dwarfs. We derived scale heights of the Galactic thin disc of $317\\pm9$ pc for M7-M9 dwarfs, $263\\pm16$ pc for L0-L3 dwarfs, and $190\\pm24$ pc for L4-L9 dwarfs. We also derived improved spectral type-colour relations in the Euclid bands. The size of the sample allowed us to characterise structure in the UCD sequence with much better statistics than before: a sharp drop in the number of objects later than L3 at the stellar/substellar boundary, a population of unusually red L dwarfs, and a gap in the mid-T dwarf sequence that suggests a rapid evolutionary phase after the clouds clear.",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.GA"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.SR",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.47151",
+   "pdf": "https://arxiv.org/pdf/2612.47151",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.45667",
+   "title": "Methane Dissociation Facilitates Magnetic Field Generation in Ice Giants",
+   "authors": [
+    "G. Tabak",
+    "T. -A. Suer",
+    "J. R. Rygg",
+    "M. Millot",
+    "T. R. Boehly",
+    "P. M. Celliers",
+    "N. Dasenbrock-Gammon",
+    "J. H. Eggert",
+    "S. Hamel",
+    "R. Jeanloz",
+    "Y. -J. Kim",
+    "K. Miyanishi",
+    "D. Murayama",
+    "T. Ogawa",
+    "N. Ozaki",
+    "T. Sano",
+    "E. G. Blackman",
+    "G. W. Collins"
+   ],
+   "abstract": "The multipolar magnetic fields of Uranus and Neptune are thought to be generated within a thin convecting shell of electrically conducting fluid, yet the identity of the conductor remains unresolved. Conductivity has been attributed largely to ionic transport in water and ammonia. Yet at ice-giant interior conditions, most conductive phases are superionic solids, whereas dynamo action requires bulk fluid motion. Methane is expected to be a major component of ice-giant interiors; here we report optical reflectivity and temperature measurements of shock-compressed methane spanning the pressure-temperature conditions of the ice-giant interiors, from which we derive its electrical conductivity. We observe an insulator-to-conductor transition at 70-150 GPa and 4,000-10,000 K, with the conductivity rising to metallic-like levels of several ~1e5 S/m - higher than that of the superionic ices, and carried by a fluid. This conductivity arises because methane dissociates, and electrons from the liberated hydrogen conduct. These results establish hydrocarbon dissociation as a dynamo-viable source of high electrical conductivity in ice giants, consistent with phase-separation models, and identify the conductivity of methane and other hydrocarbons as a key input for interior and dynamo models.",
+   "categories": [
+    "astro-ph.EP",
+    "cond-mat.mtrl-sci",
+    "physics.plasm-ph"
+   ],
+   "primary": "astro-ph.EP",
+   "feed": "astro-ph.EP",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.45667",
+   "pdf": "https://arxiv.org/pdf/2612.45667",
+   "feeds": [
+    "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.45760",
+   "title": "Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A",
+   "authors": [
+    "Zhe-Yu Daniel Lin",
+    "Alycia J. Weinberger",
+    "Jay K. Kueny",
+    "Gorden Videen"
+   ],
+   "abstract": "The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains. We utilize glitterin, which is a neural network trained on scattering of irregularly shaped grains and systematically analyze the effects of the complex refractive index (n+ik) and size distribution. We model the phase functions Z11* at i'-band (lambda=762 nm) and z'-band (lambda=909 nm) observed with the Magellan extreme adaptive optics instrument (MagAO-X). We also incorporate the phase function at K1-band (2.05 um) and its linear polarization fraction N12 observed with the Gemini Planet Imager (GPI). We find that material with k~3 can simultaneously explain the peculiar shape of Z11* and the large, 50%, forwardly peaked N12. The results favor iron with a comparable k at lambda=1 um and we assess that radiation pressure is unable to remove the small iron particles due to its larger specific weight. We find that iron is capable of reproducing the red slope seen in scattered light. However, iron is inefficient in emission and requires a separate dust population to simultaneously explain the scattered light and emission at millimeter wavelengths. The frequently observed \"universal phase function\" of dust scattering likely originates from the abundance of small grains and material of small k, like water ice and silicates, in debris disks around late-type stars or other astrophysical environments.",
+   "categories": [
+    "astro-ph.EP",
+    "cs.NE"
+   ],
+   "primary": "astro-ph.EP",
+   "feed": "astro-ph.EP",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.45760",
+   "pdf": "https://arxiv.org/pdf/2612.45760",
+   "feeds": [
+    "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46212",
+   "title": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
+   "authors": [
+    "Jiaei Tian",
+    "Jiajun Zhu",
+    "Su Wang",
+    "Mu-Tian Wang",
+    "Yao Dong",
+    "Gang Bao",
+    "Douglas N. C. Lin",
+    "Jianghui Ji"
+   ],
+   "abstract": "We report the discovery of two super-Earths orbiting the Sun-like star TOI-4647 (TIC 303204165), which form the first planet pair near the 5:4 mean motion resonance (MMR) identified by the Transiting Exoplanet Survey Satellite (TESS). The orbital periods of two super-Earths are 8.83 and 11.07 days, respectively. Multi-sector photometry from TESS reveals significant and robustly anti-correlated transit timing variations (TTVs), providing strong evidence of mutual gravitational perturbations and enabling dynamical mass measurements of $M_b = 2.53^{+0.56}_{-0.52}\\,M_{\\oplus}$ and $M_c = 3.97^{+0.92}_{-0.85}\\,M_{\\oplus}$. Dynamical modeling further indicates small but significant non-zero free eccentricities of two super-Earths. Although the conventional resonant angles derived from the first fundamental model exhibit circulation, a composite resonant angle associated with the second fundamental model of MMR librates robustly about an off-origin center. Given the relative youth of the system ($\\sim400$ Myr), the remarkably low bulk densities of both planets suggest primordial hydrogen-dominated envelopes. These properties favor a formation scenario in which two planets formed beyond the snow line and subsequently migrated inward to their current positions. TOI-4647 therefore provides a rare opportunity to probe the dynamical evolution of compact planetary systems near MMR configuration and to shed light on their migration and atmospheric evolution history.",
+   "categories": [
+    "astro-ph.EP"
+   ],
+   "primary": "astro-ph.EP",
+   "feed": "astro-ph.EP",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.46212",
+   "pdf": "https://arxiv.org/pdf/2612.46212",
+   "feeds": [
+    "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.47088",
+   "title": "1.88-m Kottamia Telescope in Time-Domain Astronomy: Opportunities and Challenges",
+   "authors": [
+    "A. M. Abdelaziz",
+    "M. Ismail",
+    "Farag Elnagahy",
+    "Yosry A. Azzam"
+   ],
+   "abstract": "The 1.88-m Kottamia Telescope has been upgraded with a Zerodur optical system, modern CCD detectors, and the Kottamia Faint Imaging Spectro-Polarimeter (KFISP) instrument, repositioning it for time-domain astrophysics. We critically assess its capabilities via two case studies: high-cadence asteroid photometry yielding robust rotation periods, and exoplanet monitoring of Kepler-76b demonstrating precise transit-timing measurements. The telescope offers substantial advantages, including a large collecting area, a strategic longitude bridging observational gaps across continents, and versatile focal-plane instrumentation. However, persistent pointing and tracking instability, limited observing nights, and insufficient rapid-response software hinder transient follow-up. Despite these challenges, our findings confirm Kottamia is a competitive asset, proving proficient in small-body characterization and exoplanet photometry. We outline a strategic roadmap to address these limitations, ensuring enhanced scientific output in the era of all-sky synoptic surveys.",
+   "categories": [
+    "astro-ph.EP"
+   ],
+   "primary": "astro-ph.EP",
+   "feed": "astro-ph.EP",
+   "announce_type": "new",
+   "link": "https://arxiv.org/abs/2612.47088",
+   "pdf": "https://arxiv.org/pdf/2612.47088",
+   "feeds": [
+    "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.45485",
+   "title": "Correcting underestimated surface densities of molecular clouds derived from $Herschel$ images by single-temperature fitting",
+   "authors": [
+    "Alexander Men'shchikov"
+   ],
+   "abstract": "Surface densities $\\Sigma$ of molecular clouds are derived by fitting one modified blackbody to each pixel of far-infrared images. In dense structures, the fitted temperature is dominated by the warmer material along the line of sight, and $\\Sigma$ is underestimated by more than a factor of 2 in the densest material. This paper presents a correction method calibrated on radiative transfer models. A single relation between the dust temperature and the effective column that shields the dust from the interstellar radiation field reproduces the temperatures of 2086 models of embedded Bonnor-Ebert spheres and 7 cylindrical filaments with a scatter of 2.4%. The correction factor is an explicit function of the derived $\\Sigma$, depends only slightly on the shapes of structures, and is adapted to radiation field strengths $G_0 =$ 0.98-483. The method applies to any $\\Sigma$ image derived by single-temperature fitting, at any angular resolution, and also gives corrected dust temperatures. Applied within the $hires$ method, it largely removes the broadening of structures caused by the single-temperature fits at coarser resolutions. Tests on 1815 additional models of cores, the filaments, and a simulated star-forming region show that the correction raises the median core mass from 0.61 to 0.96, the filament linear densities from 0.60-0.96 to 0.93-1.01, and the total $\\Sigma$ of the region from 0.66 to 0.92 of the truth. Core masses can thus be measured in corrected images, instead of fitting their integrated fluxes. In a dense area of the Aquila cloud, the correction raises the total $\\Sigma$ by a factor of 1.89. For the adopted dust properties and known field strengths, the errors relative to the models are ${\\sim}$20% in diffuse material and ${\\sim}$25% in dense structures. For real clouds, the uncertainties are ${\\sim}$30% and ${\\sim}$50%.",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "primary": "astro-ph.GA",
+   "feed": "astro-ph.IM",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.45485",
+   "pdf": "https://arxiv.org/pdf/2612.45485",
+   "feeds": [
+    "astro-ph.IM"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.45521",
+   "title": "Unanticipated spiral drift of a self-unwinding deployer for deep-sea neutrino telescope arrays",
+   "authors": [
+    "Xu Guo",
+    "Yu Chen",
+    "Si Zou",
+    "Chang Huang",
+    "Xiaoxian Guo",
+    "Junchao Ma",
+    "Hualin Mei",
+    "Xinliang Tian"
+   ],
+   "abstract": "Neutrino telescopes observe the high-energy Universe with optical sensors that record rare neutrino interactions across a cubic kilometre or more of deep water or ice. In deep-sea telescopes these sensors hang on hundreds of strings, several hundred metres long and tens of metres apart, which must be installed without drifting into one another. Self-unwinding deployers, which install a string from a buoyant drum that rises and pays it out, were expected to rise almost vertically, drifting slightly with the current. Here we report that, in a sea trial at a water depth of about 1,900 m, such a deployer instead drifted against the estimated current, reversed its drift and yawed by more than half a revolution while paying out a 220 m string, a motion we call spiral drift. Its motion relative to the water rotated with the drum axis, consistent with a body-fixed, Magnus-type lateral force from the unwinding rotation. Cable tension at offset exit points can yaw the deployer and rotate this force with it. Still-water tests support the force, and a coupled yaw-translation model the yaw. Because the cable payout locks the spin ratio near one, the drum rotation is inherent to self-unwinding. In the model, a yaw number separates straight drift from curled, self-limiting paths: in a 650 m scenario, yaw reduced the maximum excursion to about a third of that with a fixed axis. A free heading, an offset cable exit and the initial azimuth are candidate passive measures for installing strings in dense arrays.",
+   "categories": [
+    "physics.ins-det",
+    "astro-ph.IM"
+   ],
+   "primary": "physics.ins-det",
+   "feed": "astro-ph.IM",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.45521",
+   "pdf": "https://arxiv.org/pdf/2612.45521",
+   "feeds": [
+    "astro-ph.IM"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46595",
+   "title": "Optimal Statistic for Searching for Alternative Polarizations in Pulsar Timing Arrays: Distribution and Significance",
+   "authors": [
+    "Yu Hu",
+    "Ji-Ming Yu",
+    "Cheng-Gang Shao"
+   ],
+   "abstract": "Pulsar timing arrays are capable of detecting nanohertz stochastic gravitational-wave backgrounds (SGWBs) and offer a direct test of gravitational-wave polarizations beyond general relativity. The spatial correlation patterns corresponding to these polarizations serve as the primary signature for identifying them within PTA data. However, even disregarding the influence of noise, the measured correlation will deviate from theoretical curves due to the cosmic variance arising from the stochastic nature of the SGWB. In this work, we investigate the significance of the frequentist approach to searching for alternative polarizations and the impact of cosmic variance upon it. We first derived the single-component optimal statistics in the whitened frequency domain, encompassing both the standard estimator and the minimum-variance estimator that accounts for signal-induced cosmic variance. Since the OS estimators are quadratic forms in a zero-mean Gaussian vector, they follow exact generalized chi-square distributions under the null hypothesis, which determines the frequentist statistical significance for searching for alternative polarizations. Its long tail implies that the significance associated with a high signal-to-noise ratio is overestimated when compared to a Gaussian distribution. The same signal-to-noise ratio value for different polarizations corresponds to different levels of significance. On the other hand, in the presence of a signal, the cosmic variance of the SGWB itself causes the chi-squared distribution of the statistic to be broader than expected. To enable quantitative assessment of the significance of various polarizations within an SGWB signal, we formulate exact $p$-values, false alarm rates, and detection rates calibrated to each polarization.",
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "primary": "gr-qc",
+   "feed": "astro-ph.IM",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.46595",
+   "pdf": "https://arxiv.org/pdf/2612.46595",
+   "feeds": [
+    "astro-ph.IM"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46865",
+   "title": "Empirical Chromaticity Templates for Gaia DR4 Epoch Astrometry: Calibration, Binary-Orbit Validation, and Software",
+   "authors": [
+    "You Wu",
+    "Jiao Li",
+    "Chao Liu"
+   ],
+   "abstract": "In Gaia Data Release 4 epoch astrometry, extreme-color stars show time-evolving, sign-reversing along-scan offsets of 100-230 $\\mu$as between the two fields of view, whereas AFGK controls stay flat (4.40 $\\mu$as rms). Shared within each transit yet varying across $\\sim 62$ d calibration granules, they escape transit-error rescaling and resist static-color fits. Because DR4 binary models omit them, these offsets degrade orbits and distort goodness-of-fit ($\\mathrm{gof}$) selection: at $13 \\le G < 16$, $\\mathrm{gof} < 4$ rejects 38.8% of M-dwarf and 55.9% of hot-subdwarf orbits versus 2.4% for AFGK binaries. From all-sky samples of 3448 M-dwarf and 2805 extreme-blue single stars, we build two 32-granule templates linear in reception-time phase and effective wavenumber $\\nu_{\\mathrm{eff}}$. Applied without per-star free parameters to sky-disjoint holdouts, both beat uncorrected and static-color fits, cutting median rms by 28% for M-dwarf binaries (34% at $G < 13$) and 11% for extreme-blue singles (halving median $\\mathrm{gof}$). Across 133 official-mask in-domain binaries, subtraction reduces median orbital rms and uncertainties by 14%-16%, more than halves median $\\mathrm{gof}$, and rescues most $\\mathrm{gof} \\ge 4$ rejections without hiding anomalies. In 150 $\\mu$as bright-star injections ($G \\le 14.5$), template subtraction lowers median fractional semimajor-axis error from 16.6% to 11.7% for M dwarfs and from 23.0% to 14.2% for extreme-blue stars while curbing spurious eccentricity. We release both templates, refitted M-dwarf and extreme-blue binary catalogs, a reproducibility archive, and the MIT-licensed gaia_chromaticity (v1.0.1) package as a chromaticity-corrected baseline for binary orbits and sub-milliarcsecond companion searches.",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.EP",
+    "astro-ph.IM"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.IM",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.46865",
+   "pdf": "https://arxiv.org/pdf/2612.46865",
+   "feeds": [
+    "astro-ph.IM",
+    "astro-ph.SR",
+    "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46867",
+   "title": "A Data Processing Method for AIMS Imaging FTIR",
+   "authors": [
+    "Jin-Liang Wang",
+    "Shou-Lin Wei",
+    "Xian-Yong Bai",
+    "Jia-Wei He",
+    "Zi-Yao Hu",
+    "Xiao Yang",
+    "Yu-Yang Ye",
+    "Zhe-Han Zheng",
+    "Yuan-Yong Deng",
+    "Kai-Fan Ji",
+    "Lian-Wei Zhao"
+   ],
+   "abstract": "The Mg I 12.32 $\\mu$m line is a powerful diagnostic for solar magnetic fields owing to its strong Zeeman sensitivity and well-resolved triplet structure. The Accurate Infrared Magnetic field Measurements of the Sun (AIMS) facility observes this line with an imaging Fourier transform infrared spectrometer (FTIR), which records interferograms simultaneously from 128 detector elements and enables spatially resolved solar spectral reconstruction. This spatially resolved observing capability provides spectral information at different detector positions, but also introduces detector-element-dependent and spectral-dependent non-uniformities that can affect spectral consistency. We present a dedicated data-processing method for AIMS imaging FTIR observations. The method includes interferogram apodization, Fourier transformation, spectral extraction around the Mg I 12.32 $\\mu$m line, flat-field-based correction of detector-element-dependent and spectral-dependent non-uniformities, spectral curvature correction, and optional suppression of residual structured patterns. GPU acceleration is applied to the Fourier transformation step, which is the main computational bottleneck for large interferogram datasets. Application of the proposed method to AIMS observations shows that the reconstructed spectra preserve the characteristic Zeeman triplet structure and remain consistent across detector elements. The method is applicable to both sit-and-stare and raster scan observations obtained by AIMS. For raster scan observations, it enables coherent reconstruction of spectral--spatial data cubes in which sunspot umbrae and penumbrae are clearly resolved. These results provide a reliable basis for subsequent quantitative magnetic-field diagnostics.",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.IM"
+   ],
+   "primary": "astro-ph.SR",
+   "feed": "astro-ph.IM",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.46867",
+   "pdf": "https://arxiv.org/pdf/2612.46867",
+   "feeds": [
+    "astro-ph.IM",
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46950",
+   "title": "Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows",
+   "authors": [
+    "Samik Mitra",
+    "Aniket Nath",
+    "Ramananda Santra"
+   ],
+   "abstract": "Gas accreting onto a black hole normally passes through a sonic point, or through magnetosonic points if the flow is magnetised. In rotating low-angular-momentum flows, the competition between gravity, pressure and centrifugal support can produce several critical points. Finding their number and location is the first step in constructing transonic accretion solutions. We investigate how machine learning can simplify this step using Bondi accretion and 18,000 semi-analytical sub-Keplerian models in a Kerr effective potential. The intersections of the critical-energy curve with the Bernoulli parameter determine the critical radii, while its gradient distinguishes saddle-type and spiral-type (O-type) points. Among seven classification methods, a multilayer perceptron gives the best results. Predicting the number of critical points first and using separate neural networks to estimate the ordered radii of each family recovers the correct number and character, with every radius within 10 per cent of the direct value, for 99.3 per cent of models in three independent catalogues. A single neural network and the finer classical tabulation reach 97.6 and 97.9 per cent, respectively. Additional calculations guided by classifier uncertainty reduce the classification error from 1.11 to 0.43 per cent, compared with 0.99 per cent for random sampling. After training and calibration, predictions from the multilayer perceptron and Extra Trees guide numerical refinement and require 18--21 times fewer critical-energy evaluations than the adopted direct search on the test samples. This approach can be tested in more expensive transonic and transmagnetosonic accretion calculations.",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "primary": "astro-ph.HE",
+   "feed": "astro-ph.IM",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.46950",
+   "pdf": "https://arxiv.org/pdf/2612.46950",
+   "feeds": [
+    "astro-ph.IM"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46156",
+   "title": "Ultraviolet Color-Excess Conversion from GALEX NUV to CSST NUV and u Bands",
+   "authors": [
+    "Haoyang Niu",
+    "Jianping Shu",
+    "Mingxu Sun",
+    "Wenyuan Cui",
+    "Yuhui Chen",
+    "Jizhao Lv",
+    "Dejiang Wang",
+    "Xi Wang",
+    "Bingbing Wu",
+    "Yitong Du"
+   ],
+   "abstract": "This study establishes ultraviolet (UV) color-excess conversion relations from the GALEX near-ultraviolet ($NUV$) band to the $NUV$ and $u$ bands of the China Space Station Telescope (CSST), and applies these relations to the GALEX $NUV$ color-excess data published by Yang et al. (2025). This dataset is currently one of the largest UV color-excess catalogs available and has been extensively validated. Unlike purely simulated approaches, these observed data provide empirical UV extinction information from real stellar sightlines. Furthermore, we calculate the color-excess coefficient as a function of stellar parameters and line-of-sight extinction, accounting for effective-wavelength shifts in broadband photometry. Based on these theoretical color-excess coefficients, we convert the GALEX $NUV$ color-excess data into UV color-excess information for the CSST $NUV$ and $u$ bands. This study ultimately obtains UV color-excess estimates for 11,158,600 stellar records in the CSST $NUV$ and $u$ bands, with typical propagated uncertainties of approximately 0.133 mag and 0.086 mag, respectively, and constructs high-resolution UV color-excess maps based on these data. This work provides an empirical UV extinction reference for future CSST observations of GALEX-matched sources and a dynamic color-excess conversion framework that can also support estimates for other photometric bands.",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.GA",
+   "feed": "astro-ph.SR",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.46156",
+   "pdf": "https://arxiv.org/pdf/2612.46156",
+   "feeds": [
+    "astro-ph.SR"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.46671",
+   "title": "Prospects for Planet Mass Function from the 2016-2019 KMTNet Sample",
+   "authors": [
+    "Andrew Gould"
+   ],
+   "abstract": "I systematically evaluate the prospects for measuring the microlensing planet mass function by obtaining host masses for the great majority of the 88 planets in the 2016--2019 KMTNet AnomalyFinder sample with dwarf and sub-giant source stars, using the Batista et al. (2015) method of separately imaging the host and source in late-time adaptive optics (AO) observations. Because the planet/host mass ratios are generally well-determined for this sample, the host-mass measurements directly yield the planet masses. I show that only $\\sim 7$ of these 88 planets will be very difficult or impossible to measure on reasonable timescales. Of the remaining 81, 70 can be measured with Keck, leaving only 11 that will require observations with the European Extremely Large Telescope (EELT), with expected first light circa 2030.",
+   "categories": [
+    "astro-ph.EP",
+    "astro-ph.SR"
+   ],
+   "primary": "astro-ph.EP",
+   "feed": "astro-ph.SR",
+   "announce_type": "cross",
+   "link": "https://arxiv.org/abs/2612.46671",
+   "pdf": "https://arxiv.org/pdf/2612.46671",
+   "feeds": [
+    "astro-ph.SR",
+    "astro-ph.EP"
+   ],
+   "matched": {
+    "keywords": [],
+    "authors": []
+   },
+   "is_match": false
+  },
+  {
+   "id": "2612.47069",
+   "title": "Why Inner Globular Clusters Host More X-Ray Binaries",
+   "authors": [
+    "Sayantan Bhattacharya",
+    "Sudip Bhattacharyya"
+   ],
+   "abstract": "Low-mass X-ray binaries (LMXBs) form efficiently in globular clusters (GCs) through close stellar encounters. Some studies found that GCs near the center of their galaxy host more LMXBs, while others found little or no dependence on position. This debate, now two decades old, matters because it asks whether the host galaxy can influence these binaries directly. Inner GCs are also more compact, however, which raises their stellar encounter rate and could by itself explain an excess of LMXBs. Our aim is to determine which is the cause, position or size. We measured the X-ray emission of 3999 GCs in 17 galaxies of the Virgo and Fornax galaxy clusters with Chandra, and used new GC sizes (half-light radii) from Hubble images. We first compared GCs of the same optical luminosity and color, which trace GC mass and metallicity. Those at a projected distance of 1 kpc from the galaxy center host about twice as many LMXBs as those at 10 kpc. When we also compared GCs of the same half-light radius, this radial trend disappeared on average, although luminous and faint GCs differ at the $3\\sigma$ level. The number of LMXBs increases with the stellar encounter rate, estimated from GC mass and half-light radius. For the average GC, this resolves the debate: inner GCs do host more LMXBs, but because they are more compact, not because of their position. The host galaxy therefore influences the LMXB population of its GCs mainly by setting their sizes.",
    "categories": [
     "astro-ph.HE",
     "astro-ph.GA",
@@ -982,8 +1061,8 @@
    "primary": "astro-ph.HE",
    "feed": "astro-ph.SR",
    "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.41385",
-   "pdf": "https://arxiv.org/pdf/2612.41385",
+   "link": "https://arxiv.org/abs/2612.47069",
+   "pdf": "https://arxiv.org/pdf/2612.47069",
    "feeds": [
     "astro-ph.SR"
    ],
@@ -994,26 +1073,21 @@
    "is_match": false
   },
   {
-   "id": "2612.40894",
-   "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+   "id": "2612.45864",
+   "title": "Periodically modulated thermal convection associated with Stokes layer instability",
    "authors": [
-    "Yusheng Chen",
-    "Ziyu Xu",
-    "Yi-Xin Liu",
-    "Jianfeng Li"
+    "K. Hori"
    ],
-   "abstract": "A table of planetary trajectories hides much of the work of discovery: deciding what to follow and how to measure its motion. Digital Tycho asks AI agents to observe modified solar systems from a rotating planet. Agents choose the context of each exposure (time, site, pointing and magnification) and infer axial tilt, relative masses and the law of attraction. A human-guided agent improved from 79 to 97 out of 100 over five submissions on ten fixed systems. Two lessons emerged. An image may simply confirm that a target is centred. The parallax then comes from combining simultaneous pointings at two sites. The precision needed to reject a rival law depends on how far the predictions diverge in the chosen context. In a separate randomized evaluation, mean scores for 19 agent configurations ranged from 17.84 to 87.45. Only three earned any credit for identifying the functional form of the force. Agents still struggle to find where familiar physics fails. The benchmark itself rewards fitting familiar models; future tests should challenge agents to identify the variables and interactions of unfamiliar worlds.",
+   "abstract": "Unsteady boundary shear can fundamentally alter turbulent heat transport by thermal convection, yet the governing mechanisms remain an open question. Here we identify the physical mechanisms governing primary transitions in convective heat transport --specifically whether the Nusselt number is suppressed or enhanced relative to the unforced Rayleigh-B\\'{e}nard convection case. Our analysis combines two data sources of published and new numerical simulations of two-dimensional thermal convection imposed by a periodically oscillating zonal flow, with the Rayleigh and Prandtl numbers ranging $10^6 \\le Ra \\le 10^8$ and $0.2 \\le Pr \\le 7$, respectively. We find that heat transport is suppressed as the forcing frequency decreases, falling below even the steadily sheared convection case. The maximum forcing frequency capable of interacting with convection scales as the Womersley number $Wo \\sim Ra^{1/3} Pr^{0}$, governed by a balance between the nested Stokes and thermal boundary layers, where $Wo$ represents the domain height relative to the Stokes layer thickness. Furthermore, the sudden transition from heat-transport suppression to enhancement, as previously observed by Liu et al.(2023), is shown to occur when the shear Reynolds number based on the forcing amplitude exceeds a threshold, $Re_S = Wo \\; Re_{\\Delta , C}$, dictated by the global hydrodynamic instability condition $Re_{\\Delta , C}$ of the Stokes layer itself (Blennerhassett & Bassom, 2002). These scaling laws provide a physical foundation for understanding forced convective systems and dynamical shear coupling in geophysical and astrophysical fluids, including Jupiter's interior.",
    "categories": [
-    "cs.AI",
-    "astro-ph.EP",
-    "cond-mat.soft",
-    "cs.LG"
+    "physics.flu-dyn",
+    "astro-ph.EP"
    ],
-   "primary": "cs.AI",
+   "primary": "physics.flu-dyn",
    "feed": "astro-ph.EP",
    "announce_type": "cross",
-   "link": "https://arxiv.org/abs/2612.40894",
-   "pdf": "https://arxiv.org/pdf/2612.40894",
+   "link": "https://arxiv.org/abs/2612.45864",
+   "pdf": "https://arxiv.org/pdf/2612.45864",
    "feeds": [
     "astro-ph.EP"
    ],
